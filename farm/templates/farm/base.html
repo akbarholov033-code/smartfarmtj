@@ -1,0 +1,62 @@
+{% load static i18n navigation %}{% get_current_language as LANGUAGE_CODE %}
+<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('smartfarm.theme');
+      document.documentElement.dataset.theme = ['light', 'dark'].includes(saved)
+        ? saved : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    } catch { document.documentElement.dataset.theme = 'dark'; }
+  </script>
+  <title>{% translate "SmartFarm TJ" %}</title>
+  <link rel="stylesheet" href="{% static 'farm/style.css' %}?v=9">
+  <script defer src="{% static 'farm/ui.js' %}?v=7"></script>
+{% include 'farm/canopy.html' %}
+</head>
+<body>
+{% if request.resolver_match.url_name != 'login' and request.resolver_match.url_name != 'register' %}
+  {% with page=request.workspace_page|default:request.resolver_match.url_name %}
+  <div class="layout">
+    <aside class="sidebar" id="navigation">
+      <div class="brand"><a href="{% url 'landing' %}" aria-label="SmartFarm TJ" class="brand-mark">{% icon 'sprout' %}</a><span class="brand-name">SmartFarm <em>TJ</em><small>{% translate "AGRICULTURE PLATFORM" %}</small></span></div>
+      <a href="{% url 'tools_directory' %}" class="{% if page == 'tools_directory' %}active{% endif %}">{% icon 'layout-dashboard' %} {% translate 'Field tools' %}</a>
+      <div class="nav-label">{% translate "WORKSPACE" %}</div>
+      <a href="{% url 'dashboard' %}" class="{% if page == 'dashboard' %}active{% endif %}">{% icon 'layout-dashboard' %} {% translate "Dashboard" %}</a>
+      <a href="{% url 'farm_list' %}" class="{% if page == 'farm_list' or page == 'farm_detail' or page == 'farm_trash' %}active{% endif %}">{% icon 'wheat' %} {% translate "My Farms" %}</a>
+      <a href="{% url 'farm_create' %}" class="{% if page == 'farm_create' %}active{% endif %}">{% icon 'plus' %} {% translate "Add Farm" %}</a>
+      <a href="{% url 'calculator' %}" class="{% if page == 'calculator' or page == 'schedule_list' or page == 'schedule_create' %}active{% endif %}">{% icon 'droplets' %} {% translate "Irrigation" %}</a>
+      <div class="nav-label">{% translate "INSIGHTS" %}</div>
+      <a href="{% url 'calendar' %}" class="{% if page == 'calendar' %}active{% endif %}">{% icon 'calendar-days' %} {% translate "Weather & Calendar" %}</a>
+      <a href="{% url 'history' %}" class="{% if page == 'history' %}active{% endif %}">{% icon 'history' %} {% translate "Irrigation History" %}</a>
+      <a href="{% url 'statistics' %}" class="{% if page == 'statistics' %}active{% endif %}">{% icon 'chart-no-axes-combined' %} {% translate "Statistics" %}</a>
+      <a href="{% url 'settings' %}" class="{% if page == 'settings' %}active{% endif %}">{% icon 'settings' %} {% translate "Settings" %}</a>
+      <div class="nav-label">{% translate 'Field tools' %}</div>
+      {% for route,label,symbol in field_links %}<a href="{% url route %}" {% if page == route %}class="active"{% endif %}>{% icon symbol %}{% translate label %}{% if route == 'notices' and unread %}<b class="badge">{{ unread }}</b>{% endif %}</a>{% endfor %}
+      <div class="sidebar-bottom">{% if user.is_authenticated %}<div class="profile"><span class="avatar">{{ user.username|first|upper }}</span><span><strong>{{ user.username }}</strong><small>{% translate "Farm workspace" %}</small></span></div>
+      <form method="post" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button type="submit">{% icon 'log-out' %} {% translate "Logout" %}</button>
+      </form>{% else %}<a href="{% url 'login' %}">{% translate "Login" %}</a><a href="{% url 'register' %}">{% translate "Register" %}</a>{% endif %}</div>
+    </aside>
+    <main class="content" id="main-content">
+      <header class="topbar"><button class="menu-toggle ghost" type="button" aria-controls="navigation" aria-expanded="false">{% icon 'menu' %} {% translate "Menu" %}</button><span class="breadcrumb">{% translate "Workspace" %} <span>/</span> {{ title|default:page|page_title }}</span><div class="top-tools">{% include "farm/language.html" %}<span class="today">{% icon 'calendar-days' %} {% now "d M Y" %}</span></div></header><div class="page-body">{% if preview %}<p class="demo-note">{% translate "Demo workspace · Sample data" %}</p>{% endif %}
+      {% block content %}{% endblock %}</div>
+    </main>
+  </div>
+  {% endwith %}
+{% else %}
+  <div class="auth-page">
+    <section class="auth-intro"><div class="auth-art">{% icon 'sprout' %}</div><span class="eyebrow">{% translate "SMART AGRICULTURE · TAJIKISTAN" %}</span><h1>{% translate "Grow smarter." %}<br>{% translate "Water wisely." %}</h1><p>{% translate "Manage your fields, calculate irrigation needs and plan every watering from one workspace." %}</p><div class="auth-features"><span>{% icon 'droplets' %} {% translate "Irrigation planning" %}</span><span>{% icon 'chart-no-axes-combined' %} {% translate "Water analytics" %}</span></div></section>
+    <div class="auth-card"><div class="auth-tools"><a href="{% url 'dashboard' %}">{% translate "Explore demo" %}</a>{% include "farm/language.html" %}</div>
+      <div class="brand"><a href="{% url 'landing' %}" aria-label="SmartFarm TJ" class="brand-mark">{% icon 'sprout' %}</a><span class="brand-name">SmartFarm <em>TJ</em><small>{% translate "AGRICULTURE PLATFORM" %}</small></span></div>
+      <p class="tagline">{% translate "Smart irrigation for farmers of Tajikistan" %}</p>
+      {% block auth %}{% endblock %}
+    </div>
+  </div>
+{% endif %}
+</body>
+</html>

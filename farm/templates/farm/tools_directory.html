@@ -1,0 +1,6 @@
+{% extends 'farm/base.html' %}{% load i18n navigation static %}
+{% block content %}
+<h2>{% translate 'Field tools' %}</h2>
+<div class="farm-grid">{% for route,label,symbol in field_links %}
+<a class="card tool-item" href="{% url route %}"><span class="tile-icon">{% icon symbol %}</span><strong>{% translate label %}</strong><span aria-hidden="true">→</span></a>{% endfor %}</div>
+{% endblock %}

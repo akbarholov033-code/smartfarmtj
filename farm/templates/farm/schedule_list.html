@@ -1,0 +1,29 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% icon 'calendar-days' %} {% translate "Upcoming irrigation" %}</h2>
+<div class="toolbar">
+  <a class="btn" href="{% url 'schedule_create' %}">{% translate "+ New schedule" %}</a>
+  <a class="btn ghost" href="{% url 'calculator' %}">{% icon 'droplets' %} {% translate "Calculator" %}</a>
+</div>
+<div class="card">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="{% translate 'Data table' %}"><table>
+    <tr><th>{% translate "Farm" %}</th><th>{% translate "Date" %}</th><th>{% translate "Time" %}</th><th>{% translate "Water" %}</th><th></th></tr>
+    {% for schedule in schedules %}
+    <tr>
+      <td>{{ schedule.farm.name }}</td>
+      <td>{{ schedule.date|date:'d.m.Y' }}</td>
+      <td>{{ schedule.time|time:'H:i' }}</td>
+      <td>{{ schedule.water_liters|floatformat:0 }} {% translate "L" %}</td>
+      <td class="actions">{% if preview %}<a href="{% url 'login' %}?next={% url 'schedule_list' %}">{% translate "Login" %}</a>{% else %}
+        <form method="post" action="{% url 'schedule_done' schedule.pk %}">{% csrf_token %}<button type="submit">{% icon 'check' %} {% translate "Done" %}</button></form>
+        <a class="btn ghost" href="{% url 'schedule_update' schedule.pk %}">{% translate "Edit" %}</a>
+        <a class="btn ghost" href="{% url 'schedule_delete' schedule.pk %}">{% translate "Delete" %}</a>
+        {% endif %}</td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="5" class="empty">{% translate "No upcoming schedules." %}</td></tr>
+    {% endfor %}
+  </table></div>
+</div>
+{% endblock %}

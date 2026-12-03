@@ -1,0 +1,11 @@
+{% extends 'farm/base.html' %}
+{% load i18n %}
+{% block auth %}
+<h2>{% translate "Welcome back" %}</h2><p class="note">{% translate "Sign in to your farm workspace." %}</p>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button data-leaf-action type="submit">{% translate "Login" %}</button>
+</form>
+<p class="switch">{% translate "No account?" %} <a href="{% url 'register' %}{% if next %}?next={{ next|urlencode }}{% endif %}">{% translate "Register" %}</a></p>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends 'farm/base.html' %}
+{% load i18n %}
+{% block content %}
+<div class="card form-card">
+  <h2>{% translate "Delete this schedule?" %}</h2>
+  <p>{{ object.farm.name }} — {{ object.date|date:'d.m.Y' }} {{ object.time|time:'H:i' }}, {{ object.water_liters|floatformat:0 }} {% translate "L" %}</p>
+  <form method="post" class="actions">
+    {% csrf_token %}
+    <button type="submit" class="danger">{% translate "Yes, delete" %}</button>
+    <a class="btn ghost" href="{% url 'schedule_list' %}">{% translate "No, back" %}</a>
+  </form>
+</div>
+{% endblock %}

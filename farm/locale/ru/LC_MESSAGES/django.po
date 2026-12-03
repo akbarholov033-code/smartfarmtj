@@ -1,0 +1,1196 @@
+# Russian translations for SmartFarm TJ.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the SmartFarm TJ
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SmartFarm TJ VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-01 17:16+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ru <LL@li.org>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "SmartFarm TJ"
+msgstr "SmartFarm TJ"
+
+msgid "AGRICULTURE PLATFORM"
+msgstr "АГРОПЛАТФОРМА"
+
+msgid "WORKSPACE"
+msgstr "РАБОЧАЯ ОБЛАСТЬ"
+
+msgid "Dashboard"
+msgstr "Обзор"
+
+msgid "My Farms"
+msgstr "Мои фермы"
+
+msgid "Add Farm"
+msgstr "Добавить ферму"
+
+msgid "Irrigation"
+msgstr "Полив"
+
+msgid "INSIGHTS"
+msgstr "АНАЛИТИКА"
+
+msgid "Irrigation History"
+msgstr "История полива"
+
+msgid "Statistics"
+msgstr "Статистика"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Farm workspace"
+msgstr "Кабинет фермера"
+
+msgid "Logout"
+msgstr "Выйти"
+
+msgid "Login"
+msgstr "Войти"
+
+msgid "Register"
+msgstr "Регистрация"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Workspace"
+msgstr "Кабинет"
+
+msgid "Demo workspace · Sample data"
+msgstr "Деморежим · Пример данных"
+
+msgid "SMART AGRICULTURE · TAJIKISTAN"
+msgstr "УМНОЕ ЗЕМЛЕДЕЛИЕ · ТАДЖИКИСТАН"
+
+msgid "Grow smarter."
+msgstr "Выращивайте с умом."
+
+msgid "Water wisely."
+msgstr "Поливайте экономно."
+
+msgid ""
+"Manage your fields, calculate irrigation needs and plan every watering from "
+"one workspace."
+msgstr ""
+"Управляйте полями, рассчитывайте расход воды и планируйте полив в одном "
+"кабинете."
+
+msgid "Irrigation planning"
+msgstr "Планирование полива"
+
+msgid "Water analytics"
+msgstr "Анализ расхода воды"
+
+msgid "Explore demo"
+msgstr "Посмотреть демо"
+
+msgid "Smart irrigation for farmers of Tajikistan"
+msgstr "Умный полив для фермеров Таджикистана"
+
+msgid "Irrigation calculator"
+msgstr "Калькулятор полива"
+
+msgid "Upcoming schedules"
+msgstr "Ближайшие поливы"
+
+msgid "+ New schedule"
+msgstr "+ Добавить полив"
+
+msgid ""
+"Choose a farm, month, irrigation method and pump flow, then press Calculate."
+msgstr ""
+"Выберите ферму, месяц, способ полива и расход насоса, затем нажмите "
+"«Рассчитать»."
+
+msgid "Calculate"
+msgstr "Рассчитать"
+
+msgid "Daily need"
+msgstr "Суточная потребность"
+
+msgid "mm"
+msgstr "мм"
+
+msgid "Water per day"
+msgstr "Вода в сутки"
+
+msgid "L"
+msgstr "л"
+
+msgid "Duration"
+msgstr "Длительность"
+
+msgid "min"
+msgstr "мин"
+
+msgid "Recommended schedule"
+msgstr "Рекомендуемый график"
+
+msgid "L each time, early morning"
+msgstr "л за полив, ранним утром"
+
+msgid "Plan for tomorrow at 06:00"
+msgstr "Запланировать на завтра, 06:00"
+
+msgid "— the soil is wet enough or the rain covers the need."
+msgstr "— почва достаточно влажная или осадков достаточно."
+
+msgid "Drip irrigation would need"
+msgstr "Для капельного полива потребуется"
+
+msgid "L/day and save"
+msgstr "л/сутки. Экономия —"
+
+msgid "L every day."
+msgstr "л в сутки."
+
+msgid "How it was calculated (FAO-56)"
+msgstr "Расчёт по шагам (FAO-56)"
+
+msgid "Data table"
+msgstr "Таблица данных"
+
+msgid "Daylight factor p (40°N)"
+msgstr "Коэффициент светового дня p (40° с. ш.)"
+
+msgid "mm/day"
+msgstr "мм/сутки"
+
+msgid "Crop coefficient Kc"
+msgstr "Коэффициент культуры Kc"
+
+msgid "Effective rain Pe = 0.8 × rain"
+msgstr "Эффективные осадки Pe = 0,8 × осадки"
+
+msgid "Soil factor f = (80 − moisture) / 50"
+msgstr "Коэффициент почвы f = (80 − влажность) / 50"
+
+msgid "Net = (ETc − Pe) × f"
+msgstr "Нетто = (ETc − Pe) × f"
+
+msgid "mm ="
+msgstr "мм ="
+
+msgid "Gross = net ÷ efficiency"
+msgstr "Общий расход = нетто ÷ КПД"
+
+msgid "Assumptions and limitations"
+msgstr "Допущения и ограничения"
+
+#, python-format
+msgid ""
+"Uses a 40°N daylight table, mid-season crop coefficients and 80% effective "
+"rainfall. Soil moisture is a percentage of field capacity; pump flow is "
+"constant. It ignores crop growth stage, soil type, wind, humidity and "
+"weather forecasts — check the field before watering."
+msgstr ""
+"В расчёте используются длина дня на 40° с. ш., коэффициенты культур в "
+"середине сезона и 80% осадков. Влажность указана в процентах от полевой "
+"влагоёмкости. Расход насоса постоянный. Стадия роста, тип почвы, ветер, "
+"влажность воздуха и прогноз погоды не учитываются. Проверьте поле перед "
+"поливом."
+
+msgid "FARM OVERVIEW"
+msgstr "ОБЗОР ХОЗЯЙСТВА"
+
+msgid "Monitor your fields and water usage."
+msgstr "Следите за состоянием полей и расходом воды."
+
+msgid "Calculate irrigation"
+msgstr "Рассчитать полив"
+
+msgid "Farms"
+msgstr "Фермы"
+
+msgid "Total area"
+msgstr "Общая площадь"
+
+msgid "m²"
+msgstr "м²"
+
+msgid "Water used"
+msgstr "Расход воды"
+
+msgid "Schedules"
+msgstr "Поливы"
+
+msgid "Recent activities"
+msgstr "Последние действия"
+
+msgid "View history"
+msgstr "Вся история"
+
+msgid "Farm"
+msgstr "Ферма"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Water"
+msgstr "Вода"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "No activities yet."
+msgstr "Пока нет действий."
+
+msgid "Add your first farm"
+msgstr "Добавить первую ферму"
+
+msgid "Move \""
+msgstr "Переместить «"
+
+msgid "\" to trash?"
+msgstr "» в корзину?"
+
+msgid "You can restore it later from the trash."
+msgstr "Позже ферму можно восстановить из корзины."
+
+msgid "Yes, move to trash"
+msgstr "Да, в корзину"
+
+msgid "No, back"
+msgstr "Нет, назад"
+
+msgid "Added"
+msgstr "Добавлено"
+
+msgid "Crop"
+msgstr "Культура"
+
+msgid "Region"
+msgstr "Регион"
+
+msgid "Area"
+msgstr "Площадь"
+
+msgid "Soil moisture"
+msgstr "Влажность почвы"
+
+msgid "Temperature"
+msgstr "Температура"
+
+msgid "°C"
+msgstr "°C"
+
+msgid "Rainfall (24 h)"
+msgstr "Осадки за 24 ч"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Move to trash"
+msgstr "В корзину"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Edit:"
+msgstr "Изменить:"
+
+msgid "New farm"
+msgstr "Новая ферма"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Search by farm name"
+msgstr "Поиск по названию фермы"
+
+msgid "Search by farm name..."
+msgstr "Поиск по названию фермы…"
+
+msgid "Search"
+msgstr "Найти"
+
+msgid "+ Add farm"
+msgstr "+ Добавить ферму"
+
+msgid "Trash"
+msgstr "Корзина"
+
+msgid "View farm"
+msgstr "Открыть ферму"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "No farms found."
+msgstr "Фермы не найдены."
+
+msgid "Add a farm"
+msgstr "Добавить ферму"
+
+msgid "Back to farms"
+msgstr "К списку ферм"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Deleted"
+msgstr "Удалено"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Delete forever"
+msgstr "Удалить навсегда"
+
+msgid "Trash is empty."
+msgstr "Корзина пуста."
+
+msgid "Irrigation history"
+msgstr "История полива"
+
+msgid "Done"
+msgstr "Выполнено"
+
+msgid "Missed"
+msgstr "Пропущено"
+
+msgid "No history yet."
+msgstr "История пока пуста."
+
+msgid "Create account"
+msgstr "Создать аккаунт"
+
+msgid "Start managing your farms and irrigation."
+msgstr "Создайте аккаунт для управления фермами и поливом."
+
+msgid "Already registered?"
+msgstr "Уже зарегистрированы?"
+
+msgid "Delete this schedule?"
+msgstr "Удалить этот полив из графика?"
+
+msgid "Yes, delete"
+msgstr "Да, удалить"
+
+msgid "Edit schedule"
+msgstr "Изменить полив"
+
+msgid "New schedule"
+msgstr "Новый полив"
+
+msgid "Upcoming irrigation"
+msgstr "Предстоящие поливы"
+
+msgid "Calculator"
+msgstr "Калькулятор"
+
+msgid "Time"
+msgstr "Время"
+
+msgid "No upcoming schedules."
+msgstr "Предстоящих поливов нет."
+
+msgid "Logged in as"
+msgstr "Вы вошли как"
+
+msgid "Active farms"
+msgstr "Активные фермы"
+
+msgid "Per irrigation"
+msgstr "За один полив"
+
+msgid "Drip could save"
+msgstr "Экономия при капельном поливе"
+
+msgid "Water by farm"
+msgstr "Расход по фермам"
+
+msgid "No farms yet."
+msgstr "Пока нет ферм."
+
+msgid "Irrigation activity by month"
+msgstr "Полив по месяцам"
+
+msgid "No completed irrigations yet."
+msgstr "Завершённых поливов пока нет."
+
+#, python-format
+msgid ""
+"Only irrigations marked “Done” are counted. Drip saving assumes the water "
+"was applied by furrow (60% → 90% efficiency)."
+msgstr ""
+"Учитываются только выполненные поливы. Экономия рассчитана для перехода с "
+"полива по бороздам на капельный (КПД с 60% до 90%)."
+
+msgid "Welcome back"
+msgstr "С возвращением"
+
+msgid "Sign in to your farm workspace."
+msgstr "Войдите в кабинет фермера."
+
+msgid "No account?"
+msgstr "Нет аккаунта?"
+
+msgid "Orchard in Sughd"
+msgstr "Сад в Согде"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Cotton"
+msgstr "Хлопок"
+
+msgid "Wheat"
+msgstr "Пшеница"
+
+msgid "Tomato"
+msgstr "Томаты"
+
+msgid "Potato"
+msgstr "Картофель"
+
+msgid "Grapes"
+msgstr "Виноград"
+
+msgid "Onion"
+msgstr "Лук"
+
+msgid "Other"
+msgstr "Другое"
+
+msgid "Dushanbe"
+msgstr "Душанбе"
+
+msgid "Sughd"
+msgstr "Согд"
+
+msgid "Khatlon"
+msgstr "Хатлон"
+
+msgid "Gorno-Badakhshan"
+msgstr "Горный Бадахшан"
+
+msgid "Districts of Republican Subordination"
+msgstr "Районы республиканского подчинения"
+
+msgid "Planned"
+msgstr "Запланировано"
+
+msgid "Furrow"
+msgstr "По бороздам"
+
+msgid "Sprinkler"
+msgstr "Дождевание"
+
+msgid "Drip"
+msgstr "Капельный"
+
+msgid "Pump flow (L/min)"
+msgstr "Расход насоса (л/мин)"
+
+msgid "Area (m²)"
+msgstr "Площадь (м²)"
+
+msgid "Temperature (°C)"
+msgstr "Температура (°C)"
+
+msgid "Soil moisture (%)"
+msgstr "Влажность почвы (%)"
+
+msgid "Rainfall (mm)"
+msgstr "Осадки (мм)"
+
+msgid "Water (L)"
+msgstr "Вода (л)"
+
+msgid "Note"
+msgstr "Примечание"
+
+msgid "Month"
+msgstr "Месяц"
+
+msgid "Method"
+msgstr "Способ полива"
+
+msgid "No irrigation needed"
+msgstr "Полив не требуется"
+
+msgid "Every 3 days"
+msgstr "Каждые три дня"
+
+msgid "Every 2 days"
+msgstr "Каждые два дня"
+
+msgid "Daily"
+msgstr "Ежедневно"
+
+msgid "This email is already registered."
+msgstr "Этот адрес уже зарегистрирован."
+
+msgid "Enter a farm name."
+msgstr "Введите название фермы."
+
+msgid "Area must be greater than zero."
+msgstr "Площадь должна быть больше нуля."
+
+msgid "Soil moisture must be from 0 to 100."
+msgstr "Влажность почвы должна быть от 0 до 100%."
+
+msgid "Temperature must be from -50 to 60 °C."
+msgstr "Температура должна быть от −50 до 60 °C."
+
+msgid "Rainfall cannot be negative."
+msgstr "Осадки не могут быть отрицательными."
+
+msgid "Water must be greater than zero."
+msgstr "Объём воды должен быть больше нуля."
+
+msgid "Flow must be greater than zero."
+msgstr "Расход должен быть больше нуля."
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "Color theme"
+msgstr "Тема оформления"
+
+msgid "Light theme"
+msgstr "Светлая тема"
+
+msgid "Dark theme"
+msgstr "Тёмная тема"
+
+msgid "Smart agriculture"
+msgstr "Умное земледелие"
+
+msgid "Skip to content"
+msgstr "К содержанию"
+
+msgid "Navigation"
+msgstr "Навигация"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "About"
+msgstr "О нас"
+
+msgid "Features"
+msgstr "Возможности"
+
+msgid "How it works"
+msgstr "Как это работает"
+
+msgid "Contact"
+msgstr "Контакты"
+
+msgid "Get Started"
+msgstr "Начать"
+
+msgid "Agricultural intelligence"
+msgstr "Цифровое земледелие"
+
+msgid "Tajikistan"
+msgstr "Таджикистан"
+
+msgid "The Future of"
+msgstr "Будущее"
+
+msgid "Agriculture"
+msgstr "земледелия"
+
+msgid "Starts Here."
+msgstr "начинается здесь."
+
+msgid ""
+"Manage your farms, optimize irrigation, save water, and make smarter "
+"agricultural decisions with SmartFarm TJ."
+msgstr ""
+"Управляйте хозяйствами, планируйте полив и экономьте воду с помощью "
+"SmartFarm TJ."
+
+msgid "Explore Platform"
+msgstr "Изучить платформу"
+
+msgid "Field overview"
+msgstr "Обзор хозяйств"
+
+msgid "Water use · last 7 days"
+msgstr "Расход воды · 7 дней"
+
+msgid "Gulrez, Hisor · Tajikistan"
+msgstr "Гулрез, Гиссар · Таджикистан"
+
+msgid "Scroll to explore"
+msgstr "Листайте вниз"
+
+msgid "About the platform"
+msgstr "О платформе"
+
+msgid "One workspace for your fields."
+msgstr "Одно место для всех ваших полей."
+
+msgid ""
+"From a vineyard in Sughd to a cotton field in Khatlon, keep field records, "
+"irrigation plans and water reports together."
+msgstr ""
+"От виноградника в Согде до хлопкового поля в Хатлоне — храните сведения о "
+"полях, планы полива и отчёты о расходе воды вместе."
+
+msgid "Farm management"
+msgstr "Учёт хозяйств"
+
+msgid "Track crops, area and soil conditions for each field."
+msgstr "Ведите учёт культур, площади и состояния почвы каждого поля."
+
+msgid "Smart irrigation"
+msgstr "Умный полив"
+
+msgid "Estimate daily water needs for your crop and irrigation method."
+msgstr "Рассчитайте потребность в воде для вашей культуры и способа полива."
+
+msgid "Weather monitoring"
+msgstr "Мониторинг погоды"
+
+msgid "Check regional forecasts alongside the watering calendar."
+msgstr "Сверяйте региональный прогноз с календарём полива."
+
+msgid "Water analysis"
+msgstr "Анализ расхода воды"
+
+msgid "Compare water use by day, month and farm."
+msgstr "Сравнивайте расход по дням, месяцам и хозяйствам."
+
+msgid "Agricultural statistics"
+msgstr "Аграрная статистика"
+
+msgid "Explore totals from the platform’s farm and irrigation records."
+msgstr "Изучайте сводные данные по хозяйствам и поливам."
+
+msgid "Farm dashboard"
+msgstr "Панель хозяйства"
+
+msgid "Review active fields, water use and upcoming irrigation."
+msgstr "Следите за полями, расходом воды и предстоящими поливами."
+
+msgid "Revisit completed watering sessions and recorded volumes."
+msgstr "Просматривайте завершённые поливы и объёмы воды."
+
+msgid "Three languages"
+msgstr "Три языка"
+
+msgid "Use SmartFarm in Tajik, Russian or English."
+msgstr "Работайте на таджикском, русском или английском языке."
+
+msgid "Irrigation simulator"
+msgstr "Симулятор полива"
+
+msgid "How much water does a vineyard need?"
+msgstr "Сколько воды нужно винограднику?"
+
+msgid ""
+"Try a 1,000 m² vineyard in July with drip irrigation and no rain. Change the"
+" field conditions to see the daily estimate."
+msgstr ""
+"Пример для виноградника площадью 1 000 м² в июле: капельный полив, без "
+"осадков. Измените условия и узнайте суточную потребность в воде."
+
+msgid "Drip irrigation"
+msgstr "Капельное орошение"
+
+msgid "L / day"
+msgstr "л / сутки"
+
+msgid "Platform statistics"
+msgstr "Статистика платформы"
+
+msgid "The platform in numbers."
+msgstr "Платформа в цифрах."
+
+msgid "Total farms"
+msgstr "Всего хозяйств"
+
+msgid "Completed irrigations"
+msgstr "Завершённые поливы"
+
+msgid "Registered users"
+msgstr "Пользователи"
+
+msgid "Recorded water use (L)"
+msgstr "Расход воды (л)"
+
+msgid "From field to forecast."
+msgstr "От поля к плану полива."
+
+msgid "Create an account"
+msgstr "Создайте аккаунт"
+
+msgid "Add your farm"
+msgstr "Добавьте хозяйство"
+
+msgid "Enter field conditions"
+msgstr "Укажите условия на поле"
+
+msgid "Calculate irrigation needs"
+msgstr "Рассчитайте потребность в воде"
+
+msgid "Monitor your results"
+msgstr "Отслеживайте результаты"
+
+msgid "Refine your irrigation plan"
+msgstr "Уточняйте план полива"
+
+msgid "Workspace preview"
+msgstr "Предпросмотр кабинета"
+
+msgid "Inside SmartFarm."
+msgstr "Внутри SmartFarm."
+
+msgid "Open workspace"
+msgstr "Открыть кабинет"
+
+msgid "Grow Smarter. Save Water. Build a Better Future."
+msgstr "Растите с умом. Берегите воду. Создавайте лучшее будущее."
+
+msgid "Farm management and irrigation planning for Tajikistan."
+msgstr "Управление хозяйствами и планирование полива в Таджикистане."
+
+msgid "Back to top"
+msgstr "Наверх"
+
+msgid "cropped"
+msgstr "кадрирование"
+
+msgid "Weather & Calendar"
+msgstr "Погода и календарь"
+
+msgid "Water consumption"
+msgstr "Расход воды"
+
+msgid "of registered farms"
+msgstr "от всех хозяйств"
+
+msgid "registered"
+msgstr "зарегистрировано"
+
+msgid "used this month"
+msgstr "использовано за месяц"
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Drip savings"
+msgstr "Экономия при капельном поливе"
+
+msgid "of furrow equivalent"
+msgstr "от объёма при поливе по бороздам"
+
+msgid "Estimated using completed drip records"
+msgstr "Расчёт по завершённым капельным поливам"
+
+msgid "modelled efficiency"
+msgstr "расчётная эффективность"
+
+msgid "planned"
+msgstr "запланировано"
+
+msgid "L / irrigation"
+msgstr "л / полив"
+
+msgid "Water and irrigation summary"
+msgstr "Сводка по воде и поливам"
+
+msgid "Yesterday"
+msgstr "Вчера"
+
+msgid "Previous month"
+msgstr "Прошлый месяц"
+
+msgid "Recorded time"
+msgstr "Учтённое время"
+
+msgid "of"
+msgstr "из"
+
+msgid "sessions"
+msgstr "сеансов"
+
+msgid "Explore water analytics"
+msgstr "Аналитика расхода воды"
+
+msgid "No upcoming irrigation."
+msgstr "Предстоящих поливов нет."
+
+msgid "Contact details have not been published."
+msgstr "Контактные данные пока не опубликованы."
+
+msgid "Field tools"
+msgstr "Инструменты фермера"
+
+msgid "Farm map"
+msgstr "Карта ферм"
+
+msgid "Weather intelligence"
+msgstr "Погода для полива"
+
+msgid "Plant doctor"
+msgstr "Диагностика растений"
+
+msgid "Harvest forecast"
+msgstr "Прогноз урожая"
+
+msgid "Fertilizer calculator"
+msgstr "Калькулятор удобрений"
+
+msgid "Expenses"
+msgstr "Расходы"
+
+msgid "Market prices"
+msgstr "Рыночные цены"
+
+msgid "Farm reports"
+msgstr "Отчёты по фермам"
+
+msgid "Notifications"
+msgstr "Уведомления"
+
+msgid "Field analytics"
+msgstr "Аналитика хозяйства"
+
+msgid "Farm report"
+msgstr "Отчёт по ферме"
+
+msgid "Soil-test target for the selected nutrient (kg/ha)"
+msgstr "Норма выбранного питательного вещества по анализу почвы (кг/га)"
+
+msgid "Plant photo"
+msgstr "Фото растения"
+
+msgid "JPEG, PNG or WebP, up to 5 MB. Sent to OpenAI when submitted."
+msgstr "JPEG, PNG или WebP до 5 МБ. При отправке фото передаётся в OpenAI."
+
+msgid "Choose a smaller JPEG, PNG or WebP."
+msgstr "Выберите JPEG, PNG или WebP меньшего размера."
+
+msgid "Amount (TJS)"
+msgstr "Сумма (сомони)"
+
+msgid "Growing period (days)"
+msgstr "Период выращивания (дни)"
+
+msgid "Expected kg/ha (leave blank to use past harvests)"
+msgstr "Ожидаемая урожайность, кг/га (оставьте пустым для расчёта по истории)"
+
+msgid "Weather scenario adjustment (%)"
+msgstr "Поправка на погодные условия (%)"
+
+msgid "Recorded harvest (kg)"
+msgstr "Фактический урожай (кг)"
+
+msgid "Expected selling price (TJS/kg)"
+msgstr "Ожидаемая цена продажи (сомони/кг)"
+
+msgid "Planting date"
+msgstr "Дата посадки"
+
+msgid "Enter a baseline for the first season."
+msgstr "Укажите ожидаемую урожайность для первого сезона."
+
+msgid "Choose an earlier year."
+msgstr "Выберите более ранний год."
+
+msgid "From"
+msgstr "С"
+
+msgid "Through"
+msgstr "По"
+
+msgid "End date must follow start date."
+msgstr "Дата окончания должна быть не раньше начала."
+
+msgid "Heat alert"
+msgstr "Предупреждение о жаре"
+
+msgid "Rain likely"
+msgstr "Вероятен дождь"
+
+msgid "Irrigation due"
+msgstr "Пора поливать"
+
+msgid "Irrigation completed"
+msgstr "Полив завершён"
+
+msgid "Plant diagnosis ready"
+msgstr "Диагностика растения готова"
+
+msgid "Farm updated"
+msgstr "Данные фермы изменены"
+
+msgid "Plant diagnosis requires OPENAI_API_KEY on the server."
+msgstr "Для диагностики задайте OPENAI_API_KEY на сервере."
+
+msgid "Diagnosis unavailable. Check the API connection and try again."
+msgstr ""
+"Диагностика недоступна. Проверьте подключение к API и попробуйте ещё раз."
+
+msgid "Unable to read image."
+msgstr "Не удалось прочитать изображение."
+
+msgid "Price feed unavailable. Last published observations are retained."
+msgstr "Источник цен недоступен. Последние загруженные цены сохранены."
+
+msgid "Forecast unavailable. Check your connection and retry."
+msgstr "Прогноз недоступен. Проверьте подключение и повторите запрос."
+
+msgid ""
+"Select the farm for its crop and area. Use the soil report’s nutrient target"
+" and match the product grade to its label."
+msgstr ""
+"Выберите ферму с нужной культурой и площадью. Введите норму вещества из "
+"анализа почвы и проверьте состав на упаковке удобрения."
+
+msgid ""
+"Estimate from planted area and yield per hectare. Set the weather adjustment"
+" for your scenario. A blank baseline uses recorded harvests of this crop on "
+"the same farm."
+msgstr ""
+"Оценка учитывает площадь и урожайность. Задайте погодную поправку. Если "
+"урожайность не указана, расчёт использует предыдущие урожаи этой культуры на"
+" ферме."
+
+msgid "Download PDF"
+msgstr "Скачать PDF"
+
+msgid "Analyze photo"
+msgstr "Анализировать фото"
+
+msgid "Show forecast"
+msgstr "Показать прогноз"
+
+msgid "Regional forecast"
+msgstr "Региональный прогноз"
+
+msgid "Farm coordinates"
+msgstr "Координаты фермы"
+
+msgid "Humidity"
+msgstr "Влажность"
+
+msgid "Wind"
+msgstr "Ветер"
+
+msgid "Tomorrow’s high, change"
+msgstr "Изменение дневного максимума завтра"
+
+msgid "Estimated drip irrigation today"
+msgstr "Расчётный капельный полив сегодня"
+
+msgid "Active"
+msgstr "Активна"
+
+msgid "Add coordinates"
+msgstr "Добавить координаты"
+
+msgid "No records yet."
+msgstr "Записей пока нет."
+
+msgid "Estimated harvest"
+msgstr "Ожидаемый урожай"
+
+msgid "Estimated margin after recorded expenses"
+msgstr "Оценка прибыли после учтённых расходов"
+
+msgid "Calculation history"
+msgstr "История расчётов"
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Total"
+msgstr "Всего"
+
+msgid "Refresh prices"
+msgstr "Обновить цены"
+
+msgid "Market"
+msgstr "Рынок"
+
+msgid "No published observation"
+msgstr "Нет опубликованной цены"
+
+msgid "Mark as read"
+msgstr "Отметить прочитанным"
+
+msgid "No notifications."
+msgstr "Уведомлений нет."
+
+msgid "Water usage (L)"
+msgstr "Расход воды (л)"
+
+msgid "Estimated savings (L)"
+msgstr "Расчётная экономия (л)"
+
+msgid "Schedule completion"
+msgstr "Выполнение графика"
+
+msgid "Planned and recorded water for completed schedules"
+msgstr "Плановый и фактический объём завершённых поливов"
+
+msgid "Crop distribution"
+msgstr "Площади по культурам"
+
+msgid "Daily consumption"
+msgstr "Расход по дням"
+
+msgid "Expenses (TJS)"
+msgstr "Расходы (сомони)"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Expected harvest"
+msgstr "Ожидаемая дата сбора"
+
+msgid "Estimate (kg)"
+msgstr "Прогноз (кг)"
+
+msgid "Product"
+msgstr "Удобрение"
+
+msgid "Fertilizers"
+msgstr "Удобрения"
+
+msgid "Seeds"
+msgstr "Семена"
+
+msgid "Equipment"
+msgstr "Оборудование"
+
+msgid "Workers"
+msgstr "Работники"
+
+msgid "Transportation"
+msgstr "Транспорт"
+
+msgid "Other expenses"
+msgstr "Прочие расходы"
+
+msgid "Urea · 46% N"
+msgstr "Карбамид · 46% N"
+
+msgid "Potash · 60% K₂O"
+msgstr "Калийное удобрение · 60% K₂O"
+
+msgid "Triple superphosphate · 46% P₂O₅"
+msgstr "Тройной суперфосфат · 46% P₂O₅"
+
+msgid "Latitude"
+msgstr "Широта"
+
+msgid "Longitude"
+msgstr "Долгота"
+
+msgid "Enter both coordinates."
+msgstr "Укажите обе координаты."
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Широта должна быть от −90 до 90."
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Долгота должна быть от −180 до 180."
+
+msgid "Photo atlas"
+msgstr "Фотоатлас"
+
+msgid "Gallery photo"
+msgstr "Фото из атласа"
+
+msgid "Enlarge photo"
+msgstr "Увеличить фото"
+
+msgid "Previous photo"
+msgstr "Предыдущее фото"
+
+msgid "Next photo"
+msgstr "Следующее фото"
+
+msgid "Use selected photo"
+msgstr "Выбрать для анализа"
+
+msgid "Upload a photo or select a gallery photo."
+msgstr "Загрузите своё фото или выберите пример из атласа."
+
+msgid "Diagnosis history"
+msgstr "История диагностики"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Leaf structure"
+msgstr "Строение листа"
+
+msgid ""
+"Look at the serrated edge and the pale central vein. Compare the shape with "
+"the curled leaf."
+msgstr ""
+"Рассмотри зубчатый край и светлую центральную жилку. Сравни форму с "
+"фотографией скрученного листа томата."
+
+msgid "Yellowing leaflets"
+msgstr "Пожелтение листочков"
+
+msgid ""
+"Yellow and green areas share the same leaf. Compare the darker patches with "
+"the surrounding tissue."
+msgstr ""
+"На одном листе видны жёлтые и зелёные участки. Сравни тёмные пятна с "
+"окружающей тканью."
+
+msgid "Scattered spots"
+msgstr "Мелкие пятна"
+
+msgid ""
+"Many small dark spots appear against a yellow background. Zoom in to compare"
+" their spacing."
+msgstr ""
+"На жёлтом фоне заметны мелкие тёмные точки. Увеличь фото и сравни расстояние"
+" между ними."
+
+msgid "Browning at the tip"
+msgstr "Потемнение кончика"
+
+msgid ""
+"A broad brown patch reaches the leaflet tip. Follow the boundary between "
+"brown and green tissue."
+msgstr ""
+"Крупное бурое пятно доходит до кончика листочка. Проследи границу между "
+"бурой и зелёной тканью."
+
+msgid "Curled growth"
+msgstr "Скручивание листьев"
+
+msgid ""
+"The young leaflets curl at the edges. Compare their outline with the first "
+"tomato photograph."
+msgstr ""
+"Края молодых листочков закручиваются. Сравни их контур с первым фото томата."
+
+msgid "Spots on a grape leaf"
+msgstr "Пятна на листе винограда"
+
+msgid ""
+"The right panel shows pale spots across a broad leaf. Enlarge the photograph"
+" to inspect individual spots."
+msgstr ""
+"Справа на широком листе видны светлые пятна. Увеличь фото, чтобы рассмотреть"
+" каждое отдельно."

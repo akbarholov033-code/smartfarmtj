@@ -1,0 +1,2 @@
+.autumn-overlay {position:fixed;inset:0;z-index:10000;overflow:hidden;pointer-events:none;contain:strict}
+.autumn-overlay svg {position:absolute;top:0;height:auto;will-change:transform,opacity;filter:drop-shadow(0 2px 2px #3d1c1928)}

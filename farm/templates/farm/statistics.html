@@ -1,0 +1,41 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% icon 'chart-no-axes-combined' %} {% translate "Statistics" %}</h2>
+<nav class="tools-access"><a class="btn" href="{% url 'tools_directory' %}">{% icon 'layout-dashboard' %} {% translate 'Field tools' %} →</a><a href="{% url 'reports' %}">{% translate 'Farm reports' %}</a></nav>
+
+<div class="statistics-sections">
+<div class="card panel"><div class="section-head"><h3>Water analytics</h3><form method="get"><input name="format" type="hidden" value="csv"><input aria-label="Report month" type="month" required name="month" value="{% now 'Y-m' %}"> <button>Download monthly report</button></form></div><p>Today <strong>{{ today_water|floatformat:0 }} L</strong> · This week <strong>{{ week_water|floatformat:0 }} L</strong> · This month <strong>{{ month_water|floatformat:0 }} L</strong></p><p>Estimated drip savings {{ saved|floatformat:0 }} L ({{ saving_pct|floatformat:1 }}% of equivalent furrow use).</p></div><div class="cards">
+  <div class="card stat"><div class="label">{% icon 'wheat' %} {% translate "Active farms" %}</div><div class="value">{{ farm_count }}</div></div>
+  <div class="card stat"><div class="label">{% icon 'droplets' %} {% translate "Water used" %}</div><div class="value">{{ total_water|floatformat:0 }} <small>{% translate "L" %}</small></div></div>
+  <div class="card stat"><div class="label">{% icon 'gauge' %} {% translate "Per irrigation" %}</div><div class="value">{{ avg_water|floatformat:0 }} <small>{% translate "L" %}</small></div></div>
+  <div class="card stat"><div class="label">{% icon 'recycle' %} {% translate "Drip could save" %}</div><div class="value">{{ drip_saving|floatformat:0 }} <small>{% translate "L" %}</small></div></div>
+</div>
+<div class="card panel">
+  <h3>{% translate "Water by farm" %}</h3>
+  {% for item in by_farm %}
+  <div class="bar-row">
+    <span>{{ item.name }}</span>
+    <div class="bar"><div style="width: {{ item.percent|floatformat:0 }}%"></div></div>
+    <span class="num">{{ item.liters|floatformat:0 }} {% translate "L" %}</span>
+  </div>
+  {% empty %}
+  <p class="empty">{% translate "No farms yet." %}</p>
+  {% endfor %}
+</div>
+<div class="card panel">
+  <h3>{% translate "Irrigation activity by month" %}</h3>
+  {% for item in by_month %}
+  <div class="bar-row">
+    <span>{{ item.name }}</span>
+    <div class="bar"><div style="width: {{ item.percent|floatformat:0 }}%"></div></div>
+    <span class="num">{{ item.liters|floatformat:0 }} {% translate "L" %}</span>
+  </div>
+  {% empty %}
+  <p class="empty">{% translate "No completed irrigations yet." %}</p>
+  {% endfor %}
+  <p class="note">{% translate "Only irrigations marked “Done” are counted. Drip saving assumes the water was applied by furrow (60% → 90% efficiency)." %}</p>
+</div>
+{% include 'farm/bars.html' with title='Daily consumption' rows=daily %}{% include 'farm/bars.html' with title='Weekly consumption' rows=weekly %}{% include 'farm/bars.html' with title='Water by irrigation method' rows=method_rows %}
+</div>
+{% endblock %}

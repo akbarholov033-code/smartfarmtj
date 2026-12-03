@@ -1,0 +1,60 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation static %}
+{% block content %}
+<section class="hero"><div><span class="eyebrow">{% translate "FARM OVERVIEW" %}</span><h2>{% translate "Dashboard" %}</h2><p>{% if not preview %}{{ user.username }} · {% endif %}{% translate "Monitor your fields and water usage." %}</p><a class="btn" href="{% url 'calculator' %}">{% icon 'droplets' %} {% translate "Calculate irrigation" %}</a></div><div class="hero-art" aria-hidden="true">{% icon 'sprout' %}</div></section>
+<nav class="tools-access"><a class="btn" href="{% url 'tools_directory' %}">{% icon 'layout-dashboard' %} {% translate 'Field tools' %} →</a><a href="{% url 'reports' %}">{% translate 'Farm reports' %}</a></nav>
+
+<div class="metric-grid">
+  <article class="card metric">
+    <h3>{% translate "Active farms" %}</h3>
+    <div class="reading"><strong>{{ farm_count|floatformat:0 }} </strong>
+      {% include 'farm/dial.html' with percentage=active_pct %}
+    </div>
+    <p class="note">{% translate "of registered farms" %}</p>
+    <footer>{{ registered }} {% translate "registered" %} · {{ total_area|floatformat:0 }} m²</footer>
+  </article>
+
+  <article class="card metric">
+    <h3>{% translate "Water consumption" %}</h3>
+    <div class="reading"><strong>{{ total_water|floatformat:0 }} L</strong>
+      {% include 'farm/dial.html' with percentage=month_pct %}
+    </div>
+    <p class="note">{% translate "used this month" %}</p>
+    <footer>{% translate "Today" %} {{ today_water|floatformat:0 }} L · {% translate "Month" %} {{ month_water|floatformat:0 }} L</footer>
+  </article>
+
+  <article class="card metric">
+    <h3>{% translate "Drip savings" %}</h3>
+    <div class="reading"><strong>{{ saved|floatformat:0 }} L</strong>
+      {% include 'farm/dial.html' with percentage=saving_pct %}
+    </div>
+    <p class="note">{% translate "of furrow equivalent" %}</p>
+    <footer>{% translate "Estimated using completed drip records" %}</footer>
+  </article>
+
+  <article class="card metric">
+    <h3>{% translate "Completed irrigations" %}</h3>
+    <div class="reading"><strong>{{ completed|floatformat:0 }} </strong>
+      {% include 'farm/dial.html' with percentage=efficiency %}
+    </div>
+    <p class="note">{% translate "modelled efficiency" %}</p>
+    <footer>{{ planned }} {% translate "planned" %} · {{ avg_water|floatformat:0 }} {% translate "L / irrigation" %}</footer>
+  </article>
+</div><div class="card panel"><h3>{% translate "Water and irrigation summary" %}</h3><p>{% translate "Yesterday" %} {{ yesterday|floatformat:0 }} L · {% translate "Previous month" %} {{ previous_month|floatformat:0 }} L · {% translate "Recorded time" %} {{ duration }} {% translate "min" %} ({{ timed }} {% translate "of" %} {{ completed }} {% translate "sessions" %})</p><a href="{% url 'statistics' %}">{% translate "Explore water analytics" %} →</a></div>{% include 'farm/upcoming.html' %}<div class="card panel">
+  <div class="section-head"><h3>{% translate "Recent activities" %}</h3><a href="{% url 'history' %}">{% translate "View history" %} {% icon 'arrow-up-right' %}</a></div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="{% translate 'Data table' %}"><table>
+    <tr><th>{% translate "Farm" %}</th><th>{% translate "Date" %}</th><th>{% translate "Water" %}</th><th>{% translate "Status" %}</th></tr>
+    {% for schedule in recent %}
+    <tr>
+      <td>{{ schedule.farm.name }}</td>
+      <td>{{ schedule.date|date:'d.m.Y' }}</td>
+      <td>{{ schedule.water_liters|floatformat:0 }} {% translate "L" %}</td>
+      <td><span class="badge {{ schedule.status }}">{% translate schedule.get_status_display %}</span></td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="4" class="empty">{% translate "No activities yet." %} <a href="{% url 'farm_create' %}">{% translate "Add your first farm" %}</a>.</td></tr>
+    {% endfor %}
+  </table></div>
+</div>
+{% if user.is_authenticated %}<section class="panel" data-metrics="{% url 'dashboard_metrics' %}"><h3>{% translate 'Field analytics' %}</h3></section><script defer src="{% static 'farm/field_ui.js' %}"></script>{% endif %}
+{% endblock %}

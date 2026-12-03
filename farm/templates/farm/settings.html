@@ -1,0 +1,13 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% icon 'settings' %} {% translate "Settings" %}</h2>
+<p class="welcome">{% translate "Logged in as" %} {{ user.username }}</p>
+<div class="card form-card">
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">{% translate "Save" %}</button>
+  </form>
+</div>
+{% endblock %}

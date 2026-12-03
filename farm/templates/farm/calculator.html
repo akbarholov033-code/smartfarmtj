@@ -1,0 +1,64 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation l10n %}
+{% block content %}
+<h2>{% icon 'droplets' %} {% translate "Irrigation calculator" %}</h2>
+<div class="toolbar">
+  <a class="btn ghost" href="{% url 'schedule_list' %}">{% icon 'calendar-days' %} {% translate "Upcoming schedules" %}</a>
+  <a class="btn ghost" href="{% url 'schedule_create' %}">{% translate "+ New schedule" %}</a>
+</div>
+<div class="calc">
+  <div class="card">
+    {% if preview %}<h3>{% translate "Irrigation calculator" %}</h3><p>{% translate "Choose a farm, month, irrigation method and pump flow, then press Calculate." %}</p><a class="btn" href="{% url 'login' %}?next={% url 'calculator' %}">{% translate "Calculate" %}</a>{% else %}<form method="get">
+      {{ form.as_p }}
+      <button type="submit">{% translate "Calculate" %}</button>
+    </form>{% endif %}
+  </div>
+  <div>
+    {% if result %}
+    <div class="cards">
+      <div class="card stat"><div class="label">{% translate "Daily need" %}</div><div class="value">{{ result.net_mm|floatformat:2 }} <small>{% translate "mm" %}</small></div></div>
+      <div class="card stat"><div class="label">{% translate "Water per day" %}</div><div class="value">{{ result.gross_liters|floatformat:0 }} <small>{% translate "L" %}</small></div></div>
+      <div class="card stat"><div class="label">{% translate "Duration" %}</div><div class="value">{{ result.duration_minutes|floatformat:0 }} <small>{% translate "min" %}</small></div></div>
+    </div>
+    <div class="card panel advice">
+      <h3>{% translate "Recommended schedule" %}</h3>
+      {% if result.interval_days %}
+      <p><strong>{% translate result.advice %}</strong> — {{ result.schedule_liters|floatformat:0 }} {% translate "L each time, early morning" %} {{ result.time_window }}.</p>
+      <form method="post">
+        {% csrf_token %}
+        <input type="hidden" name="farm" value="{{ form.cleaned_data.farm.pk|unlocalize }}">
+        <input type="hidden" name="month" value="{{ form.cleaned_data.month|unlocalize }}">
+        <input type="hidden" name="method" value="{{ form.cleaned_data.method }}">
+        <input type="hidden" name="flow_lpm" value="{{ form.cleaned_data.flow_lpm|unlocalize }}">
+        <button type="submit">{% translate "Plan for tomorrow at 06:00" %}</button>
+      </form>
+      {% else %}
+      <p><strong>{% translate result.advice %}</strong> {% translate "— the soil is wet enough or the rain covers the need." %}</p>
+      {% endif %}
+      {% if result.saving_liters %}
+      <p class="note">{% icon 'lightbulb' %} {% translate "Drip irrigation would need" %} {{ result.drip_liters|floatformat:0 }} {% translate "L/day and save" %} {{ result.saving_liters|floatformat:0 }} {% translate "L every day." %}</p>
+      {% endif %}
+    </div>
+    <div class="card panel">
+      <h3>{% translate "How it was calculated (FAO-56)" %}</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="{% translate 'Data table' %}"><table class="steps">
+        <tr><td>{% translate "Daylight factor p (40°N)" %}</td><td>{{ result.p }}</td></tr>
+        <tr><td>ETo = p × (0.46 × T + 8)</td><td>{{ result.eto|floatformat:2 }} {% translate "mm/day" %}</td></tr>
+        <tr><td>{% translate "Crop coefficient Kc" %}</td><td>{{ result.kc }}</td></tr>
+        <tr><td>ETc = ETo × Kc</td><td>{{ result.etc|floatformat:2 }} {% translate "mm/day" %}</td></tr>
+        <tr><td>{% translate "Effective rain Pe = 0.8 × rain" %}</td><td>{{ result.effective_rain|floatformat:2 }} {% translate "mm" %}</td></tr>
+        <tr><td>{% translate "Soil factor f = (80 − moisture) / 50" %}</td><td>{{ result.soil_factor|floatformat:2 }}</td></tr>
+        <tr><td>{% translate "Net = (ETc − Pe) × f" %}</td><td>{{ result.net_mm|floatformat:2 }} {% translate "mm =" %} {{ result.net_liters|floatformat:0 }} {% translate "L" %}</td></tr>
+        <tr><td>{% translate "Gross = net ÷ efficiency" %} {{ result.efficiency }}</td><td>{{ result.gross_liters|floatformat:0 }} {% translate "L" %}</td></tr>
+      </table></div>
+    </div>
+    {% elif not preview %}
+    <div class="card"><p class="note">{% translate "Choose a farm, month, irrigation method and pump flow, then press Calculate." %}</p></div>
+    {% endif %}
+    <div class="card panel">
+      <h3>{% translate "Assumptions and limitations" %}</h3>
+      <p class="note">{% translate "Uses a 40°N daylight table, mid-season crop coefficients and 80% effective rainfall. Soil moisture is a percentage of field capacity; pump flow is constant. It ignores crop growth stage, soil type, wind, humidity and weather forecasts — check the field before watering." %}</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

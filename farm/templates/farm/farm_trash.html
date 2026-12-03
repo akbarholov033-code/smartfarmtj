@@ -1,0 +1,23 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% icon 'trash-2' %} {% translate "Trash" %}</h2>
+<div class="toolbar"><a class="btn ghost" href="{% url 'farm_list' %}">{% translate "Back to farms" %}</a></div>
+<div class="card">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="{% translate 'Data table' %}"><table>
+    <tr><th>{% translate "Name" %}</th><th>{% translate "Deleted" %}</th><th></th></tr>
+    {% for farm in farms %}
+    <tr>
+      <td>{{ farm.name }}</td>
+      <td>{{ farm.deleted_at|date:'d.m.Y H:i' }}</td>
+      <td class="actions">
+        <form method="post" action="{% url 'farm_restore' farm.pk %}">{% csrf_token %}<button type="submit">{% translate "Restore" %}</button></form>
+        <form method="post" action="{% url 'farm_destroy' farm.pk %}">{% csrf_token %}<button type="submit" class="danger">{% translate "Delete forever" %}</button></form>
+      </td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="3" class="empty">{% translate "Trash is empty." %}</td></tr>
+    {% endfor %}
+  </table></div>
+</div>
+{% endblock %}

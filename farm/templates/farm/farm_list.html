@@ -1,0 +1,18 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% translate "My Farms" %}</h2>
+<div class="toolbar">
+  <form method="get">
+    <input name="q" value="{{ q }}" aria-label="{% translate 'Search by farm name' %}" placeholder="{% translate 'Search by farm name...' %}">
+    <button type="submit" class="ghost">{% translate "Search" %}</button>
+  </form>
+  <a class="btn" href="{% url 'farm_create' %}">{% translate "+ Add farm" %}</a>
+  <a class="btn ghost" href="{% url 'farm_trash' %}">{% icon 'trash-2' %} {% translate "Trash" %}</a>
+</div>
+<div class="farm-grid">
+{% for farm in farms %}
+<article class="card farm-tile"><div class="farm-top"><span class="tile-icon">{% icon 'wheat' %}</span><span class="badge">{% translate farm.get_crop_display %}</span></div><h3>{% if preview %}{{ farm.name }}{% else %}<a href="{% url 'farm_detail' farm.pk %}">{{ farm.name }}</a>{% endif %}</h3><p class="note">{% icon 'map-pin' %} {% translate farm.get_region_display %}</p><div class="farm-metrics"><div><span>{% translate "Area" %}</span><strong>{{ farm.area_m2|floatformat:0 }} {% translate "m²" %}</strong></div><div><span>{% translate "Soil moisture" %}</span><strong>{{ farm.soil_moisture }}%</strong></div></div>{% if not preview %}<div class="farm-metrics"><div><span>Temperature</span><strong>{{ farm.temperature }} °C</strong></div><div><span>Water used</span><strong>{{ farm.consumed|default:0|floatformat:0 }} L</strong></div></div><p class="badge">{{ farm.planned }} planned</p><div class="actions"><a class="btn" href="{% url 'farm_detail' farm.pk %}">{% translate "View farm" %} {% icon 'arrow-up-right' %}</a><a class="btn ghost" href="{% url 'farm_update' farm.pk %}">{% translate "Edit" %}</a><a class="btn ghost" href="{% url 'farm_delete' farm.pk %}">{% translate "Delete" %}</a></div>{% endif %}</article>
+{% empty %}<div class="card empty">{% translate "No farms found." %} <a href="{% url 'farm_create' %}">{% translate "Add a farm" %}</a>.</div>{% endfor %}
+</div>
+{% endblock %}

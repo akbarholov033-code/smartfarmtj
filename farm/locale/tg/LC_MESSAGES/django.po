@@ -1,0 +1,1196 @@
+# Tajik translations for SmartFarm TJ.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the SmartFarm TJ
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SmartFarm TJ VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-01 17:16+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: tg <LL@li.org>\n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "SmartFarm TJ"
+msgstr "SmartFarm TJ"
+
+msgid "AGRICULTURE PLATFORM"
+msgstr "ПЛАТФОРМАИ КИШОВАРЗӢ"
+
+msgid "WORKSPACE"
+msgstr "БАХШИ КОРӢ"
+
+msgid "Dashboard"
+msgstr "Шарҳи умумӣ"
+
+msgid "My Farms"
+msgstr "Хоҷагиҳои ман"
+
+msgid "Add Farm"
+msgstr "Илова кардани хоҷагӣ"
+
+msgid "Irrigation"
+msgstr "Обёрӣ"
+
+msgid "INSIGHTS"
+msgstr "ТАҲЛИЛ"
+
+msgid "Irrigation History"
+msgstr "Таърихи обёрӣ"
+
+msgid "Statistics"
+msgstr "Омор"
+
+msgid "Settings"
+msgstr "Танзимот"
+
+msgid "Farm workspace"
+msgstr "Утоқи кишоварз"
+
+msgid "Logout"
+msgstr "Баромадан"
+
+msgid "Login"
+msgstr "Ворид шудан"
+
+msgid "Register"
+msgstr "Сабти ном"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Workspace"
+msgstr "Утоқи корӣ"
+
+msgid "Demo workspace · Sample data"
+msgstr "Намоиш · Маълумоти намунавӣ"
+
+msgid "SMART AGRICULTURE · TAJIKISTAN"
+msgstr "КИШОВАРЗИИ ҲУШМАНД · ТОҶИКИСТОН"
+
+msgid "Grow smarter."
+msgstr "Бо дониш парвариш кунед."
+
+msgid "Water wisely."
+msgstr "Обро сарфа кунед."
+
+msgid ""
+"Manage your fields, calculate irrigation needs and plan every watering from "
+"one workspace."
+msgstr ""
+"Киштзорҳоро идора кунед, талаботи обро ҳисоб кунед ва обёриро дар як ҷо ба "
+"нақша гиред."
+
+msgid "Irrigation planning"
+msgstr "Банақшагирии обёрӣ"
+
+msgid "Water analytics"
+msgstr "Таҳлили сарфи об"
+
+msgid "Explore demo"
+msgstr "Дидани намуна"
+
+msgid "Smart irrigation for farmers of Tajikistan"
+msgstr "Обёрии ҳушманд барои кишоварзони Тоҷикистон"
+
+msgid "Irrigation calculator"
+msgstr "Ҳисобкунаки обёрӣ"
+
+msgid "Upcoming schedules"
+msgstr "Обёриҳои наздик"
+
+msgid "+ New schedule"
+msgstr "+ Илова кардани обёрӣ"
+
+msgid ""
+"Choose a farm, month, irrigation method and pump flow, then press Calculate."
+msgstr ""
+"Хоҷагӣ, моҳ, усули обёрӣ ва сарфи оби насосро интихоб карда, «Ҳисоб "
+"кардан»-ро пахш кунед."
+
+msgid "Calculate"
+msgstr "Ҳисоб кардан"
+
+msgid "Daily need"
+msgstr "Талаботи шабонарӯзӣ"
+
+msgid "mm"
+msgstr "мм"
+
+msgid "Water per day"
+msgstr "Об дар як шабонарӯз"
+
+msgid "L"
+msgstr "л"
+
+msgid "Duration"
+msgstr "Давомнокӣ"
+
+msgid "min"
+msgstr "дақ"
+
+msgid "Recommended schedule"
+msgstr "Ҷадвали тавсиявӣ"
+
+msgid "L each time, early morning"
+msgstr "л дар ҳар обёрӣ, субҳи барвақт"
+
+msgid "Plan for tomorrow at 06:00"
+msgstr "Барои фардо соати 06:00 ба нақша гирифтан"
+
+msgid "— the soil is wet enough or the rain covers the need."
+msgstr "— намии хок ё миқдори боришот кофист."
+
+msgid "Drip irrigation would need"
+msgstr "Барои обёрии қатрагӣ лозим аст"
+
+msgid "L/day and save"
+msgstr "л дар рӯз. Сарфа —"
+
+msgid "L every day."
+msgstr "л дар рӯз."
+
+msgid "How it was calculated (FAO-56)"
+msgstr "Марҳилаҳои ҳисоб (FAO-56)"
+
+msgid "Data table"
+msgstr "Ҷадвали маълумот"
+
+msgid "Daylight factor p (40°N)"
+msgstr "Коэффисиенти рӯшноии рӯз p (40° арзи шимолӣ)"
+
+msgid "mm/day"
+msgstr "мм/рӯз"
+
+msgid "Crop coefficient Kc"
+msgstr "Коэффисиенти зироат Kc"
+
+msgid "Effective rain Pe = 0.8 × rain"
+msgstr "Боришоти самаранок Pe = 0,8 × боришот"
+
+msgid "Soil factor f = (80 − moisture) / 50"
+msgstr "Коэффисиенти хок f = (80 − намӣ) / 50"
+
+msgid "Net = (ETc − Pe) × f"
+msgstr "Талаботи холис = (ETc − Pe) × f"
+
+msgid "mm ="
+msgstr "мм ="
+
+msgid "Gross = net ÷ efficiency"
+msgstr "Сарфи умумӣ = талаботи холис ÷ самаранокӣ"
+
+msgid "Assumptions and limitations"
+msgstr "Фарзияҳо ва маҳдудиятҳо"
+
+#, python-format
+msgid ""
+"Uses a 40°N daylight table, mid-season crop coefficients and 80% effective "
+"rainfall. Soil moisture is a percentage of field capacity; pump flow is "
+"constant. It ignores crop growth stage, soil type, wind, humidity and "
+"weather forecasts — check the field before watering."
+msgstr ""
+"Ҳисоб дарозии рӯзро дар арзи 40° шимолӣ, коэффисиентҳои зироат дар миёнаи "
+"мавсим ва 80% боришотро истифода мебарад. Намии хок бо фоиз аз намғунҷоиши "
+"саҳроӣ дода мешавад. Сарфи насос доимист. Марҳилаи сабзиш, навъи хок, шамол,"
+" намии ҳаво ва пешгӯии обу ҳаво ба ҳисоб гирифта намешаванд. Пеш аз обёрӣ "
+"киштзорро санҷед."
+
+msgid "FARM OVERVIEW"
+msgstr "ШАРҲИ ХОҶАГӢ"
+
+msgid "Monitor your fields and water usage."
+msgstr "Ҳолати киштзорҳо ва сарфи обро пайгирӣ кунед."
+
+msgid "Calculate irrigation"
+msgstr "Ҳисоб кардани обёрӣ"
+
+msgid "Farms"
+msgstr "Хоҷагиҳо"
+
+msgid "Total area"
+msgstr "Масоҳати умумӣ"
+
+msgid "m²"
+msgstr "м²"
+
+msgid "Water used"
+msgstr "Оби сарфшуда"
+
+msgid "Schedules"
+msgstr "Обёриҳо"
+
+msgid "Recent activities"
+msgstr "Амалҳои охирин"
+
+msgid "View history"
+msgstr "Дидани таърих"
+
+msgid "Farm"
+msgstr "Хоҷагӣ"
+
+msgid "Date"
+msgstr "Сана"
+
+msgid "Water"
+msgstr "Об"
+
+msgid "Status"
+msgstr "Ҳолат"
+
+msgid "No activities yet."
+msgstr "Ҳоло амале сабт нашудааст."
+
+msgid "Add your first farm"
+msgstr "Илова кардани хоҷагии аввал"
+
+msgid "Move \""
+msgstr "«"
+
+msgid "\" to trash?"
+msgstr "»-ро ба сабад гузаронем?"
+
+msgid "You can restore it later from the trash."
+msgstr "Баъдтар хоҷагиро аз сабад барқарор кардан мумкин аст."
+
+msgid "Yes, move to trash"
+msgstr "Ҳа, ба сабад"
+
+msgid "No, back"
+msgstr "Не, бозгашт"
+
+msgid "Added"
+msgstr "Илова шуд"
+
+msgid "Crop"
+msgstr "Зироат"
+
+msgid "Region"
+msgstr "Минтақа"
+
+msgid "Area"
+msgstr "Масоҳат"
+
+msgid "Soil moisture"
+msgstr "Намии хок"
+
+msgid "Temperature"
+msgstr "Ҳарорат"
+
+msgid "°C"
+msgstr "°C"
+
+msgid "Rainfall (24 h)"
+msgstr "Боришот дар 24 соат"
+
+msgid "Edit"
+msgstr "Таҳрир"
+
+msgid "Move to trash"
+msgstr "Ба сабад"
+
+msgid "Back"
+msgstr "Бозгашт"
+
+msgid "Edit:"
+msgstr "Таҳрир:"
+
+msgid "New farm"
+msgstr "Хоҷагии нав"
+
+msgid "Save"
+msgstr "Сабт кардан"
+
+msgid "Search by farm name"
+msgstr "Ҷустуҷӯ аз рӯи номи хоҷагӣ"
+
+msgid "Search by farm name..."
+msgstr "Ҷустуҷӯ аз рӯи номи хоҷагӣ…"
+
+msgid "Search"
+msgstr "Ҷустуҷӯ"
+
+msgid "+ Add farm"
+msgstr "+ Илова кардани хоҷагӣ"
+
+msgid "Trash"
+msgstr "Сабад"
+
+msgid "View farm"
+msgstr "Дидани хоҷагӣ"
+
+msgid "Delete"
+msgstr "Нест кардан"
+
+msgid "No farms found."
+msgstr "Хоҷагӣ ёфт нашуд."
+
+msgid "Add a farm"
+msgstr "Илова кардани хоҷагӣ"
+
+msgid "Back to farms"
+msgstr "Ба рӯйхати хоҷагиҳо"
+
+msgid "Name"
+msgstr "Ном"
+
+msgid "Deleted"
+msgstr "Нест шуд"
+
+msgid "Restore"
+msgstr "Барқарор кардан"
+
+msgid "Delete forever"
+msgstr "Ба таври доимӣ нест кардан"
+
+msgid "Trash is empty."
+msgstr "Сабад холист."
+
+msgid "Irrigation history"
+msgstr "Таърихи обёрӣ"
+
+msgid "Done"
+msgstr "Иҷро шуд"
+
+msgid "Missed"
+msgstr "Гузашт"
+
+msgid "No history yet."
+msgstr "Таърих ҳоло холист."
+
+msgid "Create account"
+msgstr "Кушодани ҳисоб"
+
+msgid "Start managing your farms and irrigation."
+msgstr "Барои идора кардани хоҷагиҳо ва обёрӣ ҳисоб кушоед."
+
+msgid "Already registered?"
+msgstr "Аллакай сабти ном кардаед?"
+
+msgid "Delete this schedule?"
+msgstr "Ин обёриро аз ҷадвал нест кунем?"
+
+msgid "Yes, delete"
+msgstr "Ҳа, нест кардан"
+
+msgid "Edit schedule"
+msgstr "Таҳрири обёрӣ"
+
+msgid "New schedule"
+msgstr "Обёрии нав"
+
+msgid "Upcoming irrigation"
+msgstr "Обёриҳои оянда"
+
+msgid "Calculator"
+msgstr "Ҳисобкунак"
+
+msgid "Time"
+msgstr "Вақт"
+
+msgid "No upcoming schedules."
+msgstr "Обёрии наздик ба нақша гирифта нашудааст."
+
+msgid "Logged in as"
+msgstr "Шумо ворид шудед бо номи"
+
+msgid "Active farms"
+msgstr "Хоҷагиҳои фаъол"
+
+msgid "Per irrigation"
+msgstr "Барои як обёрӣ"
+
+msgid "Drip could save"
+msgstr "Сарфа бо обёрии қатрагӣ"
+
+msgid "Water by farm"
+msgstr "Сарфи об аз рӯи хоҷагӣ"
+
+msgid "No farms yet."
+msgstr "Ҳоло хоҷагӣ нест."
+
+msgid "Irrigation activity by month"
+msgstr "Обёрӣ аз рӯи моҳ"
+
+msgid "No completed irrigations yet."
+msgstr "Ҳоло обёрии анҷомёфта нест."
+
+#, python-format
+msgid ""
+"Only irrigations marked “Done” are counted. Drip saving assumes the water "
+"was applied by furrow (60% → 90% efficiency)."
+msgstr ""
+"Танҳо обёриҳои анҷомёфта ҳисоб мешаванд. Сарфа барои гузариш аз обёрии ҷӯякӣ"
+" ба қатрагӣ ҳисоб шудааст (самаранокӣ аз 60% то 90%)."
+
+msgid "Welcome back"
+msgstr "Хуш омадед"
+
+msgid "Sign in to your farm workspace."
+msgstr "Ба утоқи кишоварз ворид шавед."
+
+msgid "No account?"
+msgstr "Ҳисоб надоред?"
+
+msgid "Orchard in Sughd"
+msgstr "Боғ дар Суғд"
+
+msgid "Language"
+msgstr "Забон"
+
+msgid "Cotton"
+msgstr "Пахта"
+
+msgid "Wheat"
+msgstr "Гандум"
+
+msgid "Tomato"
+msgstr "Помидор"
+
+msgid "Potato"
+msgstr "Картошка"
+
+msgid "Grapes"
+msgstr "Ангур"
+
+msgid "Onion"
+msgstr "Пиёз"
+
+msgid "Other"
+msgstr "Дигар"
+
+msgid "Dushanbe"
+msgstr "Душанбе"
+
+msgid "Sughd"
+msgstr "Суғд"
+
+msgid "Khatlon"
+msgstr "Хатлон"
+
+msgid "Gorno-Badakhshan"
+msgstr "Бадахшони Кӯҳӣ"
+
+msgid "Districts of Republican Subordination"
+msgstr "Ноҳияҳои тобеи ҷумҳурӣ"
+
+msgid "Planned"
+msgstr "Ба нақша гирифта шудааст"
+
+msgid "Furrow"
+msgstr "Ҷӯякӣ"
+
+msgid "Sprinkler"
+msgstr "Боронӣ"
+
+msgid "Drip"
+msgstr "Қатрагӣ"
+
+msgid "Pump flow (L/min)"
+msgstr "Сарфи насос (л/дақ)"
+
+msgid "Area (m²)"
+msgstr "Масоҳат (м²)"
+
+msgid "Temperature (°C)"
+msgstr "Ҳарорат (°C)"
+
+msgid "Soil moisture (%)"
+msgstr "Намии хок (%)"
+
+msgid "Rainfall (mm)"
+msgstr "Боришот (мм)"
+
+msgid "Water (L)"
+msgstr "Об (л)"
+
+msgid "Note"
+msgstr "Эзоҳ"
+
+msgid "Month"
+msgstr "Моҳ"
+
+msgid "Method"
+msgstr "Усули обёрӣ"
+
+msgid "No irrigation needed"
+msgstr "Обёрӣ лозим нест"
+
+msgid "Every 3 days"
+msgstr "Ҳар се рӯз"
+
+msgid "Every 2 days"
+msgstr "Ҳар ду рӯз"
+
+msgid "Daily"
+msgstr "Ҳар рӯз"
+
+msgid "This email is already registered."
+msgstr "Ин суроға аллакай сабт шудааст."
+
+msgid "Enter a farm name."
+msgstr "Номи хоҷагиро ворид кунед."
+
+msgid "Area must be greater than zero."
+msgstr "Масоҳат бояд аз сифр зиёд бошад."
+
+msgid "Soil moisture must be from 0 to 100."
+msgstr "Намии хок бояд аз 0 то 100% бошад."
+
+msgid "Temperature must be from -50 to 60 °C."
+msgstr "Ҳарорат бояд аз −50 то 60 °C бошад."
+
+msgid "Rainfall cannot be negative."
+msgstr "Миқдори боришот набояд манфӣ бошад."
+
+msgid "Water must be greater than zero."
+msgstr "Ҳаҷми об бояд аз сифр зиёд бошад."
+
+msgid "Flow must be greater than zero."
+msgstr "Сарфи об бояд аз сифр зиёд бошад."
+
+msgid "Email"
+msgstr "Почтаи электронӣ"
+
+msgid "Color theme"
+msgstr "Мавзӯи намоиш"
+
+msgid "Light theme"
+msgstr "Мавзӯи равшан"
+
+msgid "Dark theme"
+msgstr "Мавзӯи торик"
+
+msgid "Smart agriculture"
+msgstr "Кишоварзии ҳушманд"
+
+msgid "Skip to content"
+msgstr "Ба муҳтаво"
+
+msgid "Navigation"
+msgstr "Паймоиш"
+
+msgid "Home"
+msgstr "Асосӣ"
+
+msgid "About"
+msgstr "Дар бораи мо"
+
+msgid "Features"
+msgstr "Имкониятҳо"
+
+msgid "How it works"
+msgstr "Тарзи кор"
+
+msgid "Contact"
+msgstr "Тамос"
+
+msgid "Get Started"
+msgstr "Оғоз кардан"
+
+msgid "Agricultural intelligence"
+msgstr "Кишоварзии рақамӣ"
+
+msgid "Tajikistan"
+msgstr "Тоҷикистон"
+
+msgid "The Future of"
+msgstr "Ояндаи"
+
+msgid "Agriculture"
+msgstr "кишоварзӣ"
+
+msgid "Starts Here."
+msgstr "аз ин ҷо оғоз меёбад."
+
+msgid ""
+"Manage your farms, optimize irrigation, save water, and make smarter "
+"agricultural decisions with SmartFarm TJ."
+msgstr ""
+"Бо SmartFarm TJ хоҷагиҳоро идора кунед, обёриро ба нақша гиред ва обро сарфа"
+" намоед."
+
+msgid "Explore Platform"
+msgstr "Шиносоӣ бо платформа"
+
+msgid "Field overview"
+msgstr "Шарҳи хоҷагиҳо"
+
+msgid "Water use · last 7 days"
+msgstr "Сарфи об · 7 рӯз"
+
+msgid "Gulrez, Hisor · Tajikistan"
+msgstr "Гулрез, Ҳисор · Тоҷикистон"
+
+msgid "Scroll to explore"
+msgstr "Ба поён гузаред"
+
+msgid "About the platform"
+msgstr "Дар бораи платформа"
+
+msgid "One workspace for your fields."
+msgstr "Ҳамаи заминҳо дар як ҷо."
+
+msgid ""
+"From a vineyard in Sughd to a cotton field in Khatlon, keep field records, "
+"irrigation plans and water reports together."
+msgstr ""
+"Аз токзори Суғд то пахтазори Хатлон — маълумоти замин, нақшаи обёрӣ ва "
+"ҳисоботи сарфи обро якҷо нигоҳ доред."
+
+msgid "Farm management"
+msgstr "Идораи хоҷагиҳо"
+
+msgid "Track crops, area and soil conditions for each field."
+msgstr "Зироат, масоҳат ва ҳолати хоки ҳар заминро сабт кунед."
+
+msgid "Smart irrigation"
+msgstr "Обёрии ҳушманд"
+
+msgid "Estimate daily water needs for your crop and irrigation method."
+msgstr "Талаботи обро аз рӯйи зироат ва тарзи обёрӣ ҳисоб кунед."
+
+msgid "Weather monitoring"
+msgstr "Мушоҳидаи обу ҳаво"
+
+msgid "Check regional forecasts alongside the watering calendar."
+msgstr "Пешгӯии минтақаро бо тақвими обёрӣ муқоиса кунед."
+
+msgid "Water analysis"
+msgstr "Таҳлили сарфи об"
+
+msgid "Compare water use by day, month and farm."
+msgstr "Сарфи обро аз рӯйи рӯз, моҳ ва хоҷагӣ муқоиса кунед."
+
+msgid "Agricultural statistics"
+msgstr "Омори кишоварзӣ"
+
+msgid "Explore totals from the platform’s farm and irrigation records."
+msgstr "Маълумоти умумии хоҷагиҳо ва обёриро бинед."
+
+msgid "Farm dashboard"
+msgstr "Панели хоҷагӣ"
+
+msgid "Review active fields, water use and upcoming irrigation."
+msgstr "Заминҳои фаъол, сарфи об ва обёрии ояндаро пайгирӣ кунед."
+
+msgid "Revisit completed watering sessions and recorded volumes."
+msgstr "Обёриҳои анҷомёфта ва ҳаҷми обро бубинед."
+
+msgid "Three languages"
+msgstr "Се забон"
+
+msgid "Use SmartFarm in Tajik, Russian or English."
+msgstr "Бо забони тоҷикӣ, русӣ ё англисӣ кор кунед."
+
+msgid "Irrigation simulator"
+msgstr "Санҷиши обёрӣ"
+
+msgid "How much water does a vineyard need?"
+msgstr "Ба токзор чӣ қадар об лозим аст?"
+
+msgid ""
+"Try a 1,000 m² vineyard in July with drip irrigation and no rain. Change the"
+" field conditions to see the daily estimate."
+msgstr ""
+"Мисоли токзори 1 000 м² дар моҳи июл бо обёрии қатрагӣ ва бе бориш. Шароитро"
+" тағйир диҳед ва талаботи шабонарӯзиро бинед."
+
+msgid "Drip irrigation"
+msgstr "Обёрии қатрагӣ"
+
+msgid "L / day"
+msgstr "л / рӯз"
+
+msgid "Platform statistics"
+msgstr "Омори платформа"
+
+msgid "The platform in numbers."
+msgstr "Платформа дар рақамҳо."
+
+msgid "Total farms"
+msgstr "Ҳамаи хоҷагиҳо"
+
+msgid "Completed irrigations"
+msgstr "Обёриҳои анҷомёфта"
+
+msgid "Registered users"
+msgstr "Корбарони сабтиномшуда"
+
+msgid "Recorded water use (L)"
+msgstr "Сарфи об (л)"
+
+msgid "From field to forecast."
+msgstr "Аз замин то нақшаи обёрӣ."
+
+msgid "Create an account"
+msgstr "Ҳисоб кушоед"
+
+msgid "Add your farm"
+msgstr "Хоҷагиро илова кунед"
+
+msgid "Enter field conditions"
+msgstr "Шароити заминро ворид кунед"
+
+msgid "Calculate irrigation needs"
+msgstr "Талаботи обро ҳисоб кунед"
+
+msgid "Monitor your results"
+msgstr "Натиҷаҳоро пайгирӣ кунед"
+
+msgid "Refine your irrigation plan"
+msgstr "Нақшаи обёриро такмил диҳед"
+
+msgid "Workspace preview"
+msgstr "Намоиши кабинет"
+
+msgid "Inside SmartFarm."
+msgstr "Дар дохили SmartFarm."
+
+msgid "Open workspace"
+msgstr "Кушодани кабинет"
+
+msgid "Grow Smarter. Save Water. Build a Better Future."
+msgstr "Оқилона кишт кунед. Обро сарфа кунед. Ояндаи беҳтар созед."
+
+msgid "Farm management and irrigation planning for Tajikistan."
+msgstr "Идораи хоҷагиҳо ва банақшагирии обёрӣ дар Тоҷикистон."
+
+msgid "Back to top"
+msgstr "Ба боло"
+
+msgid "cropped"
+msgstr "буриш"
+
+msgid "Weather & Calendar"
+msgstr "Обу ҳаво ва тақвим"
+
+msgid "Water consumption"
+msgstr "Сарфи об"
+
+msgid "of registered farms"
+msgstr "аз ҳамаи хоҷагиҳо"
+
+msgid "registered"
+msgstr "сабтиномшуда"
+
+msgid "used this month"
+msgstr "дар ин моҳ сарф шуд"
+
+msgid "Today"
+msgstr "Имрӯз"
+
+msgid "Drip savings"
+msgstr "Сарфа аз обёрии қатрагӣ"
+
+msgid "of furrow equivalent"
+msgstr "аз ҳаҷми обёрии ҷӯякӣ"
+
+msgid "Estimated using completed drip records"
+msgstr "Ҳисоб аз рӯйи обёриҳои қатрагии анҷомёфта"
+
+msgid "modelled efficiency"
+msgstr "самаранокии ҳисобшуда"
+
+msgid "planned"
+msgstr "ба нақша гирифта шудааст"
+
+msgid "L / irrigation"
+msgstr "л / обёрӣ"
+
+msgid "Water and irrigation summary"
+msgstr "Ҷамъбасти об ва обёрӣ"
+
+msgid "Yesterday"
+msgstr "Дирӯз"
+
+msgid "Previous month"
+msgstr "Моҳи гузашта"
+
+msgid "Recorded time"
+msgstr "Вақти сабтшуда"
+
+msgid "of"
+msgstr "аз"
+
+msgid "sessions"
+msgstr "маротиба"
+
+msgid "Explore water analytics"
+msgstr "Таҳлили сарфи об"
+
+msgid "No upcoming irrigation."
+msgstr "Обёрии оянда нест."
+
+msgid "Contact details have not been published."
+msgstr "Маълумоти тамос ҳанӯз нашр нашудааст."
+
+msgid "Field tools"
+msgstr "Абзорҳои деҳқон"
+
+msgid "Farm map"
+msgstr "Харитаи хоҷагиҳо"
+
+msgid "Weather intelligence"
+msgstr "Обу ҳаво барои обёрӣ"
+
+msgid "Plant doctor"
+msgstr "Ташхиси растаниҳо"
+
+msgid "Harvest forecast"
+msgstr "Пешгӯии ҳосил"
+
+msgid "Fertilizer calculator"
+msgstr "Ҳисобкунаки нуриҳо"
+
+msgid "Expenses"
+msgstr "Хароҷот"
+
+msgid "Market prices"
+msgstr "Нархҳои бозор"
+
+msgid "Farm reports"
+msgstr "Ҳисоботи хоҷагиҳо"
+
+msgid "Notifications"
+msgstr "Огоҳиномаҳо"
+
+msgid "Field analytics"
+msgstr "Таҳлили хоҷагӣ"
+
+msgid "Farm report"
+msgstr "Ҳисоботи хоҷагӣ"
+
+msgid "Soil-test target for the selected nutrient (kg/ha)"
+msgstr "Меъёри моддаи ғизоӣ аз рӯи таҳлили хок (кг/га)"
+
+msgid "Plant photo"
+msgstr "Акси растанӣ"
+
+msgid "JPEG, PNG or WebP, up to 5 MB. Sent to OpenAI when submitted."
+msgstr ""
+"JPEG, PNG ё WebP то 5 МБ. Ҳангоми фиристодан акс ба OpenAI дода мешавад."
+
+msgid "Choose a smaller JPEG, PNG or WebP."
+msgstr "Акси хурдтарро дар шакли JPEG, PNG ё WebP интихоб кунед."
+
+msgid "Amount (TJS)"
+msgstr "Маблағ (сомонӣ)"
+
+msgid "Growing period (days)"
+msgstr "Давраи парвариш (рӯз)"
+
+msgid "Expected kg/ha (leave blank to use past harvests)"
+msgstr "Ҳосилнокии пешбинишуда, кг/га (барои ҳисоб аз рӯи таърих холӣ монед)"
+
+msgid "Weather scenario adjustment (%)"
+msgstr "Ислоҳ аз рӯи обу ҳаво (%)"
+
+msgid "Recorded harvest (kg)"
+msgstr "Ҳосили воқеӣ (кг)"
+
+msgid "Expected selling price (TJS/kg)"
+msgstr "Нархи эҳтимолии фурӯш (сомонӣ/кг)"
+
+msgid "Planting date"
+msgstr "Санаи кишт"
+
+msgid "Enter a baseline for the first season."
+msgstr "Барои мавсими аввал ҳосилнокии пешбинишударо ворид кунед."
+
+msgid "Choose an earlier year."
+msgstr "Соли пештарро интихоб кунед."
+
+msgid "From"
+msgstr "Аз"
+
+msgid "Through"
+msgstr "То"
+
+msgid "End date must follow start date."
+msgstr "Санаи анҷом бояд пас аз санаи оғоз бошад."
+
+msgid "Heat alert"
+msgstr "Огоҳӣ аз гармӣ"
+
+msgid "Rain likely"
+msgstr "Эҳтимоли борон зиёд аст"
+
+msgid "Irrigation due"
+msgstr "Вақти обёрӣ"
+
+msgid "Irrigation completed"
+msgstr "Обёрӣ анҷом ёфт"
+
+msgid "Plant diagnosis ready"
+msgstr "Ташхиси растанӣ омода аст"
+
+msgid "Farm updated"
+msgstr "Маълумоти хоҷагӣ тағйир ёфт"
+
+msgid "Plant diagnosis requires OPENAI_API_KEY on the server."
+msgstr "Барои ташхис OPENAI_API_KEY-ро дар сервер танзим кунед."
+
+msgid "Diagnosis unavailable. Check the API connection and try again."
+msgstr "Ташхис дастнорас аст. Пайвасти API-ро санҷида, боз кӯшиш кунед."
+
+msgid "Unable to read image."
+msgstr "Акс хонда нашуд."
+
+msgid "Price feed unavailable. Last published observations are retained."
+msgstr "Манбаи нархҳо дастнорас аст. Нархҳои охирин нигоҳ дошта шудаанд."
+
+msgid "Forecast unavailable. Check your connection and retry."
+msgstr "Пешгӯӣ дастнорас аст. Пайвастро санҷед ва боз кӯшиш кунед."
+
+msgid ""
+"Select the farm for its crop and area. Use the soil report’s nutrient target"
+" and match the product grade to its label."
+msgstr ""
+"Хоҷагиро аз рӯи зироат ва масоҳат интихоб кунед. Меъёри ғизоро аз таҳлили "
+"хок гирифта, таркиби нуриро аз тамға санҷед."
+
+msgid ""
+"Estimate from planted area and yield per hectare. Set the weather adjustment"
+" for your scenario. A blank baseline uses recorded harvests of this crop on "
+"the same farm."
+msgstr ""
+"Ҳисоб аз масоҳат ва ҳосилнокӣ вобаста аст. Ислоҳи обу ҳаворо ворид кунед. "
+"Агар ҳосилнокӣ холӣ бошад, ҳосили пешинаи ҳамин зироат истифода мешавад."
+
+msgid "Download PDF"
+msgstr "Боргирии PDF"
+
+msgid "Analyze photo"
+msgstr "Таҳлили акс"
+
+msgid "Show forecast"
+msgstr "Намоиши пешгӯӣ"
+
+msgid "Regional forecast"
+msgstr "Пешгӯии минтақавӣ"
+
+msgid "Farm coordinates"
+msgstr "Координатҳои хоҷагӣ"
+
+msgid "Humidity"
+msgstr "Намнокӣ"
+
+msgid "Wind"
+msgstr "Шамол"
+
+msgid "Tomorrow’s high, change"
+msgstr "Тағйири ҳарорати баландтарини фардо"
+
+msgid "Estimated drip irrigation today"
+msgstr "Ҳаҷми тахминии обёрии қатрагӣ барои имрӯз"
+
+msgid "Active"
+msgstr "Фаъол"
+
+msgid "Add coordinates"
+msgstr "Иловаи координатҳо"
+
+msgid "No records yet."
+msgstr "Ҳоло сабт нест."
+
+msgid "Estimated harvest"
+msgstr "Ҳосили эҳтимолӣ"
+
+msgid "Estimated margin after recorded expenses"
+msgstr "Фоидаи тахминӣ пас аз хароҷоти сабтшуда"
+
+msgid "Calculation history"
+msgstr "Таърихи ҳисобҳо"
+
+msgid "Show"
+msgstr "Намоиш"
+
+msgid "Total"
+msgstr "Ҳамагӣ"
+
+msgid "Refresh prices"
+msgstr "Навсозии нархҳо"
+
+msgid "Market"
+msgstr "Бозор"
+
+msgid "No published observation"
+msgstr "Нархи нашршуда нест"
+
+msgid "Mark as read"
+msgstr "Ҳамчун хондашуда қайд кардан"
+
+msgid "No notifications."
+msgstr "Огоҳинома нест."
+
+msgid "Water usage (L)"
+msgstr "Сарфи об (л)"
+
+msgid "Estimated savings (L)"
+msgstr "Сарфаи тахминӣ (л)"
+
+msgid "Schedule completion"
+msgstr "Иҷрои ҷадвал"
+
+msgid "Planned and recorded water for completed schedules"
+msgstr "Об аз рӯи нақша ва сабти воқеии обёриҳои анҷомшуда"
+
+msgid "Crop distribution"
+msgstr "Масоҳат аз рӯи зироатҳо"
+
+msgid "Daily consumption"
+msgstr "Сарфи рӯзона"
+
+msgid "Expenses (TJS)"
+msgstr "Хароҷот (сомонӣ)"
+
+msgid "Category"
+msgstr "Гурӯҳ"
+
+msgid "Expected harvest"
+msgstr "Санаи эҳтимолии ҷамъоварӣ"
+
+msgid "Estimate (kg)"
+msgstr "Пешгӯӣ (кг)"
+
+msgid "Product"
+msgstr "Нурӣ"
+
+msgid "Fertilizers"
+msgstr "Нуриҳо"
+
+msgid "Seeds"
+msgstr "Тухмӣ"
+
+msgid "Equipment"
+msgstr "Таҷҳизот"
+
+msgid "Workers"
+msgstr "Коргарон"
+
+msgid "Transportation"
+msgstr "Нақлиёт"
+
+msgid "Other expenses"
+msgstr "Хароҷоти дигар"
+
+msgid "Urea · 46% N"
+msgstr "Карбамид · 46% N"
+
+msgid "Potash · 60% K₂O"
+msgstr "Нурии калийдор · 60% K₂O"
+
+msgid "Triple superphosphate · 46% P₂O₅"
+msgstr "Суперфосфати сегона · 46% P₂O₅"
+
+msgid "Latitude"
+msgstr "Арз"
+
+msgid "Longitude"
+msgstr "Тӯл"
+
+msgid "Enter both coordinates."
+msgstr "Ҳар ду координатаро ворид кунед."
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Арз бояд аз −90 то 90 бошад."
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Тӯл бояд аз −180 то 180 бошад."
+
+msgid "Photo atlas"
+msgstr "Фотоатлас"
+
+msgid "Gallery photo"
+msgstr "Акс аз атлас"
+
+msgid "Enlarge photo"
+msgstr "Калон кардани акс"
+
+msgid "Previous photo"
+msgstr "Акси пешина"
+
+msgid "Next photo"
+msgstr "Акси навбатӣ"
+
+msgid "Use selected photo"
+msgstr "Интихоб барои таҳлил"
+
+msgid "Upload a photo or select a gallery photo."
+msgstr "Акси худро бор кунед ё аз атлас интихоб намоед."
+
+msgid "Diagnosis history"
+msgstr "Таърихи ташхис"
+
+msgid "Close"
+msgstr "Пӯшидан"
+
+msgid "Leaf structure"
+msgstr "Сохти барг"
+
+msgid ""
+"Look at the serrated edge and the pale central vein. Compare the shape with "
+"the curled leaf."
+msgstr ""
+"Ба канори дандонадор ва раги равшани марказӣ нигаред. Шаклро бо акси барги "
+"печида муқоиса кунед."
+
+msgid "Yellowing leaflets"
+msgstr "Зардшавии баргчаҳо"
+
+msgid ""
+"Yellow and green areas share the same leaf. Compare the darker patches with "
+"the surrounding tissue."
+msgstr ""
+"Дар як барг қисмҳои зарду сабз дида мешаванд. Доғҳои торикро бо бофтаи атроф"
+" муқоиса кунед."
+
+msgid "Scattered spots"
+msgstr "Доғҳои хурд"
+
+msgid ""
+"Many small dark spots appear against a yellow background. Zoom in to compare"
+" their spacing."
+msgstr ""
+"Дар заминаи зард доғҳои хурди торик намоёнанд. Аксро калон карда, фосилаи "
+"онҳоро муқоиса кунед."
+
+msgid "Browning at the tip"
+msgstr "Тирашавии нӯги барг"
+
+msgid ""
+"A broad brown patch reaches the leaflet tip. Follow the boundary between "
+"brown and green tissue."
+msgstr ""
+"Доғи калони қаҳваранг то нӯги баргча мерасад. Сарҳади қисми сабз ва "
+"қаҳварангро бинед."
+
+msgid "Curled growth"
+msgstr "Печиши баргҳо"
+
+msgid ""
+"The young leaflets curl at the edges. Compare their outline with the first "
+"tomato photograph."
+msgstr ""
+"Канори баргчаҳои ҷавон печидааст. Шаклашонро бо акси аввали помидор муқоиса "
+"кунед."
+
+msgid "Spots on a grape leaf"
+msgstr "Доғҳо дар барги ангур"
+
+msgid ""
+"The right panel shows pale spots across a broad leaf. Enlarge the photograph"
+" to inspect individual spots."
+msgstr ""
+"Дар тарафи рост дар барги паҳн доғҳои равшан ҳастанд. Аксро калон карда, ҳар"
+" доғро алоҳида бинед."

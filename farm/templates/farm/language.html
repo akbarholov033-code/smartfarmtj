@@ -1,0 +1,21 @@
+{% load i18n navigation %}{% get_current_language as current %}
+<div class="preferences">
+  <div class="theme-switch" role="group" aria-label="{% translate 'Color theme' %}">
+    <button type="button" data-mode="light" aria-label="{% translate 'Light theme' %}" title="{% translate 'Light theme' %}">{% icon 'sun' %}</button>
+    <button type="button" data-mode="dark" aria-label="{% translate 'Dark theme' %}" title="{% translate 'Dark theme' %}">{% icon 'moon' %}</button>
+  </div>
+  <details class="lang-menu">
+    <summary title="{% translate 'Language' %}" aria-label="{% translate 'Language' %} · {{ current|upper }}">
+      {% icon 'globe' %}<b>{% if current == 'ru' %}RU{% elif current == 'tg' %}TJ{% else %}EN{% endif %}</b>{% icon 'chevron-down' %}
+    </summary>
+    <form method="post" action="{% url 'set_language' %}">
+      {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
+      {% get_available_languages as languages %}
+      {% for code, label in languages %}
+        <button name="language" value="{{ code }}" lang="{{ code }}" {% if current == code %}aria-current="true"{% endif %}>
+          <span>{{ label }}</span>{% if current == code %}{% icon 'check' %}{% endif %}
+        </button>
+      {% endfor %}
+    </form>
+  </details>
+</div>

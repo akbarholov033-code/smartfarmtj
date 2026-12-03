@@ -1,0 +1,15 @@
+{% extends 'farm/base.html' %}
+{% load i18n %}
+{% block content %}
+{% if object %}<h2>{% translate "Edit:" %} {{ object.name }}</h2>{% else %}<h2>{% translate "New farm" %}</h2>{% endif %}
+<div class="card form-card">
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <div class="actions">
+      <button type="submit">{% translate "Save" %}</button>
+      <a class="btn ghost" href="{% url 'farm_list' %}">{% translate "Back" %}</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

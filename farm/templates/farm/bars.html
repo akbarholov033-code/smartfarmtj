@@ -1,0 +1,1 @@
+<section class="card panel"><h3>{{ title }}</h3>{% for item in rows %}<div class="bar-row"><span>{{ item.name }}</span><div class="bar"><div style="width:{{ item.percent|floatformat:'0u' }}%"></div></div><span>{{ item.liters|floatformat:0 }} L</span></div>{% empty %}<p class="note">No completed irrigations yet.</p>{% endfor %}</section>

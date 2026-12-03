@@ -1,0 +1,27 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% icon 'history' %} {% translate "Irrigation history" %}</h2>
+<div class="card">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="{% translate 'Data table' %}"><table>
+    <tr><th>{% translate "Farm" %}</th><th>{% translate "Crop" %}</th><th>{% translate "Date" %}</th><th>{% translate "Water" %}</th><th>{% translate "Status" %}</th></tr>
+    {% for schedule in schedules %}
+    <tr>
+      <td>{{ schedule.farm.name }}</td>
+      <td>{% translate schedule.farm.get_crop_display %}</td>
+      <td>{{ schedule.date|date:'d.m.Y' }} {{ schedule.time|time:'H:i' }}</td>
+      <td>{{ schedule.water_liters|floatformat:0 }} {% translate "L" %}</td>
+      <td><span class="badge {{ schedule.status }}">{% if schedule.status == 'done' %}{% translate "Done" %}{% else %}{% translate "Missed" %}{% endif %}</span>
+        {% if not preview and schedule.status == 'planned' and not schedule.farm.is_deleted %}
+          <form method="post" action="{% url 'schedule_done' schedule.pk %}">{% csrf_token %}
+            <input type="hidden" name="from_history" value="1">
+            <button type="submit">{% translate "Done" %}</button>
+          </form>
+        {% endif %}</td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="5" class="empty">{% translate "No history yet." %}</td></tr>
+    {% endfor %}
+  </table></div>
+</div>
+{% endblock %}

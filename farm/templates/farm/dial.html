@@ -1,0 +1,7 @@
+<div class="dial" data-percent="{{ percentage|floatformat:'0u' }}">
+  <svg viewBox="0 0 80 80" aria-hidden="true">
+    <circle cx="40" cy="40" r="34"/>
+    <circle class="arc" pathLength="100" cx="40" cy="40" r="34"/>
+  </svg>
+  <b>{{ percentage|floatformat:0 }}%</b>
+</div>

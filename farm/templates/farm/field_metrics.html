@@ -1,0 +1,11 @@
+{% load i18n l10n %}<div class="cards">
+<div class="card"><h3>{% translate 'Active farms' %}</h3><b data-count="{{ active_farms }}">{{ active_farms }}</b></div>
+<div class="card"><h3>{% translate 'Total area' %}</h3><b data-count="{{ total_area|unlocalize }}">{{ total_area|floatformat:0 }}</b> m²</div>
+<div class="card"><h3>{% translate 'Water usage (L)' %}</h3><b data-count="{{ water|unlocalize }}">{{ water|floatformat:0 }}</b> L</div>
+<div class="card"><h3>{% translate 'Estimated savings (L)' %}</h3><b data-count="{{ saved|unlocalize }}">{{ saved|floatformat:0 }}</b> L</div>
+<div class="card"><h3>{% translate 'Schedule completion' %}</h3>{{ rate|default_if_none:'—' }} %</div>
+</div>
+<div class="card panel"><h3>{% translate 'Planned and recorded water for completed schedules' %}</h3>{{ plan|floatformat:1|default:'—' }} L / {{ actual|floatformat:1|default:'—' }} L</div>
+<div class="facts panel"><section class="card"><h3>{% translate 'Crop distribution' %}</h3><div class="crop-ring"></div>{% for label,area in distribution %}<p data-area="{{ area|unlocalize }}">{{ label }} · {{ area|floatformat:0 }} m²</p>{% empty %}—{% endfor %}</section>
+<section class="card"><h3>{% translate 'Daily consumption' %}</h3><svg class="water-line" viewBox="0 0 240 64" aria-hidden="true"></svg>{% for r in daily %}<small data-reading="{{ r.liters|unlocalize }}">{{ r.name|date:'d M' }} · {{ r.liters|floatformat:0 }} L </small>{% endfor %}</section></div>
+{% include 'farm/bars.html' with title=_('Water by farm') rows=farm_rows %}{% include 'farm/bars.html' with title=_('Irrigation activity by month') rows=monthly %}

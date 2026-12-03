@@ -1,0 +1,74 @@
+{% extends 'farm/base.html' %}
+{% load i18n %}
+{% block content %}
+<section class="hero preview-hero">
+  <div>
+    <span class="eyebrow">{% translate "Guest preview" %}</span>
+    <h2>{{ page_title }}</h2>
+    {% if page == 'farm_list' %}
+      <p>{% translate "Keep your fields, crops, area and soil readings in one place." %}</p>
+      <a class="btn" href="{% url 'farm_create' %}"><i data-lucide="plus" aria-hidden="true"></i> {% translate "Add Farm" %}</a>
+    {% elif page == 'calculator' %}
+      <p>{% translate "Estimate how much water a field needs and how long to run the pump." %}</p>
+      <a class="btn" href="{% url 'login' %}?next={% url 'calculator' %}">{% translate "Calculate irrigation" %}</a>
+      <a class="btn ghost" href="{% url 'schedule_list' %}">{% translate "Upcoming schedules" %}</a>
+    {% elif page == 'schedule_list' %}
+      <p>{% translate "Plan when to water each field and track completed irrigation." %}</p>
+      <a class="btn" href="{% url 'schedule_create' %}">{% translate "New schedule" %}</a>
+    {% elif page == 'history' or page == 'statistics' %}
+      <p>{% translate "Review past irrigation and see how much water your fields use." %}</p>
+      <a class="btn" href="{% url 'login' %}?next={{ request.path|urlencode }}">{% translate "Login" %}</a>
+    {% else %}
+      <p>{% translate "Manage your fields, calculate irrigation needs and plan every watering from one workspace." %}</p>
+      <a class="btn" href="{% url 'farm_create' %}"><i data-lucide="plus" aria-hidden="true"></i> {% translate "Add Farm" %}</a>
+      <a class="btn ghost" href="{% url 'register' %}">{% translate "Create account" %}</a>
+    {% endif %}
+  </div>
+  <div class="hero-art" aria-hidden="true"><i data-lucide="sprout"></i></div>
+</section>
+{% if page == 'dashboard' %}
+  <div class="cards preview-cards">
+    <a class="card preview-card" href="{% url 'farm_list' %}">
+      <i data-lucide="wheat" aria-hidden="true"></i>
+      <h3>{% translate "My Farms" %}</h3>
+      <p>{% translate "Keep your fields, crops, area and soil readings in one place." %}</p>
+    </a>
+    <a class="card preview-card" href="{% url 'calculator' %}">
+      <i data-lucide="droplets" aria-hidden="true"></i>
+      <h3>{% translate "Irrigation calculator" %}</h3>
+      <p>{% translate "Estimate how much water a field needs and how long to run the pump." %}</p>
+    </a>
+    <a class="card preview-card" href="{% url 'schedule_list' %}">
+      <i data-lucide="calendar-days" aria-hidden="true"></i>
+      <h3>{% translate "Upcoming irrigation" %}</h3>
+      <p>{% translate "Plan when to water each field and track completed irrigation." %}</p>
+    </a>
+    <a class="card preview-card" href="{% url 'statistics' %}">
+      <i data-lucide="chart-no-axes-combined" aria-hidden="true"></i>
+      <h3>{% translate "Statistics" %}</h3>
+      <p>{% translate "Review past irrigation and see how much water your fields use." %}</p>
+    </a>
+  </div>
+{% else %}
+  <div class="card preview-example">
+    <div class="section-head"><h3>{% translate "Example data" %}</h3></div>
+    <dl class="preview-values">
+      <div><dt>{% translate "Farm" %}</dt><dd>{% translate "Sample wheat field" %}</dd></div>
+      {% if page == 'farm_list' %}
+        <div><dt>{% translate "Area" %}</dt><dd>1 000 {% translate "m²" %}</dd></div>
+        <div><dt>{% translate "Soil moisture" %}</dt><dd>55%</dd></div>
+      {% elif page == 'calculator' %}
+        <div><dt>{% translate "Water per day" %}</dt><dd>4 608 {% translate "L" %}</dd></div>
+        <div><dt>{% translate "Duration" %}</dt><dd>46 {% translate "min" %}</dd></div>
+      {% else %}
+        <div><dt>{% translate "Water" %}</dt><dd>13 824 {% translate "L" %}</dd></div>
+        {% if page == 'statistics' %}
+          <div><dt>{% translate "Per irrigation" %}</dt><dd>13 824 {% translate "L" %}</dd></div>
+        {% else %}
+          <div><dt>{% translate "Status" %}</dt><dd>{% if page == 'history' %}{% translate "Done" %}{% else %}{% translate "Planned" %}{% endif %}</dd></div>
+        {% endif %}
+      {% endif %}
+    </dl>
+  </div>
+{% endif %}
+{% endblock %}

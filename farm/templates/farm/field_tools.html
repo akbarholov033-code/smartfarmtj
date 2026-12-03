@@ -1,0 +1,29 @@
+{% extends 'farm/base.html' %}{% load i18n static navigation l10n %}
+{% block content %}
+<header class="field-heading"><p class="eyebrow">SmartFarm TJ</p><h2>{{ title }}</h2></header>
+{% if error %}<p class="errorlist" role="alert">{{ error }}</p>{% endif %}
+{% if form %}<section class="card form-card">
+
+<form method="{% if get %}get{% else %}post{% endif %}">
+{% if not get %}{% csrf_token %}{% endif %}{{ form.as_p }}
+<button type="submit">{% if mode == 'reports' %}{% translate 'Download PDF' %}{% elif mode == 'weather' %}{% translate 'Show forecast' %}{% else %}{% translate 'Save' %}{% endif %}</button>
+</form></section>{% endif %}
+{% if mode == 'weather' %}
+{% if forecast %}<section class="card panel" data-update-weather><h3>{{ selected }} · {{ selected.get_region_display }}</h3>
+<p>{{ forecast.time }} · Open-Meteo · {% if selected.latitude == None %}{% translate 'Regional forecast' %}{% else %}{% translate 'Farm coordinates' %}{% endif %}</p>
+<div class="facts"><strong>{{ forecast.temp }} °C</strong><span>{% translate "Humidity" %} {{ forecast.humidity }}%</span><span>{% translate "Wind" %} {{ forecast.wind }} km/h</span></div>
+<p>{% translate "Tomorrow’s high, change" %} {{ forecast.delta|floatformat:1 }} °C</p>
+<p class="advice">{% translate "Estimated drip irrigation today" %} · <strong>{{ forecast.liters|floatformat:0 }} L</strong></p>
+<div class="forecast-days">{% for d in forecast.days %}<div><b>{{ d.time }}</b><small>{{ d.temperature_2m_min }}…{{ d.temperature_2m_max }} °C</small><small>☔ {{ d.precipitation_probability_max }}% · {{ d.precipitation_sum }} mm</small>{% if d.temperature_2m_max >= 35 %}<small>{% translate "Heat alert" %}</small>{% endif %}{% if d.precipitation_probability_max >= 70 %}<small>{% translate "Rain likely" %}</small>{% endif %}</div>{% endfor %}</div></section>{% endif %}
+<a class="btn ghost" href="{% url 'calendar' %}">{% translate 'Weather & Calendar' %}</a>
+{% elif mode == 'expenses' %}
+<section class="card panel"><form method="get" action="{% url 'expenses' %}"><label>{% translate 'Month' %}<input type="month" name="month" value="{{ month|date:'Y-m' }}" required></label><button>{% translate 'Show' %}</button></form>
+<p>{% translate 'Month' %} · {{ month_total|floatformat:2 }} TJS &nbsp; / &nbsp; {% translate 'Total' %} · {{ total|floatformat:2 }} TJS</p>
+{% for r in chart %}<div class="bar-row"><span>{{ r.name }}</span><div class="bar"><div style="width:{{ r.percent|unlocalize }}%"></div></div><b>{{ r.liters|floatformat:2 }} TJS</b></div>{% endfor %}</section>
+{% for r in records %}<article class="card panel"><h3>{{ r.farm }} · {{ r.amount }} TJS</h3><p>{{ r.date }} · {{ r.get_category_display }} · {{ r.note }}</p><div class="actions"><a href="{% url 'edit_expense' r.pk %}">{% translate 'Edit' %}</a><form method="post" action="{% url 'delete_expense' r.pk %}">{% csrf_token %}<button class="ghost">{% translate 'Delete' %}</button></form></div></article>{% empty %}<p class="empty">{% translate 'No records yet.' %}</p>{% endfor %}
+{% elif mode == 'notices' %}
+{% for r in records %}<article class="card panel notice"><h3>{% translate r.title %}{% if not r.read %} ●{% endif %}</h3><p>{{ r.created }} · {{ r.detail }}</p><div class="actions">{% if not r.read %}<form action="{% url 'notice_action' r.pk 'read' %}" method="post">{% csrf_token %}<button>{% translate 'Mark as read' %}</button></form>{% endif %}<form action="{% url 'notice_action' r.pk 'delete' %}" method="post">{% csrf_token %}<button class="ghost">{% translate 'Delete' %}</button></form></div></article>{% empty %}<p class="empty">{% translate 'No notifications.' %}</p>{% endfor %}
+{% endif %}
+{% if form and not form.fields.farm.queryset.exists %}<p class="panel"><a href="{% url 'farm_create' %}">{% translate 'Add your first farm' %}</a></p>{% endif %}
+<script defer src="{% static 'farm/field_ui.js' %}"></script>
+{% endblock %}

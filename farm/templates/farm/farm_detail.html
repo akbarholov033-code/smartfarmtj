@@ -1,0 +1,20 @@
+{% extends 'farm/base.html' %}
+{% load i18n navigation %}
+{% block content %}
+<h2>{% icon 'wheat' %} {{ farm.name }}</h2>
+<p class="welcome">{% translate "Added" %} {{ farm.created_at|date:'d.m.Y' }}</p>
+<div class="facts">
+  <div class="card stat"><div class="label">{% translate "Crop" %}</div><div class="value">{% translate farm.get_crop_display %}</div></div>
+  <div class="card stat"><div class="label">{% translate "Region" %}</div><div class="value" style="font-size:20px">{% translate farm.get_region_display %}</div></div>
+  <div class="card stat"><div class="label">{% translate "Area" %}</div><div class="value">{{ farm.area_m2|floatformat:0 }} <small>{% translate "m²" %}</small></div></div>
+  <div class="card stat"><div class="label">{% translate "Soil moisture" %}</div><div class="value">{{ farm.soil_moisture }} <small>%</small></div></div>
+  <div class="card stat"><div class="label">{% translate "Temperature" %}</div><div class="value">{{ farm.temperature }} <small>{% translate "°C" %}</small></div></div>
+  <div class="card stat"><div class="label">{% translate "Rainfall (24 h)" %}</div><div class="value">{{ farm.rainfall_mm }} <small>{% translate "mm" %}</small></div></div>
+</div>
+<div class="actions">
+  <a class="btn" href="{% url 'calculator' %}?farm={{ farm.pk }}&month={% now 'n' %}&method=furrow&flow_lpm=100">{% icon 'droplets' %} {% translate "Calculate irrigation" %}</a>
+  <a class="btn ghost" href="{% url 'farm_update' farm.pk %}">{% translate "Edit" %}</a>
+  <a class="btn ghost" href="{% url 'farm_delete' farm.pk %}">{% translate "Move to trash" %}</a>
+  <a class="btn ghost" href="{% url 'farm_list' %}">{% translate "Back" %}</a>
+</div>
+<section class="card panel"><h3>Field performance</h3><p>{{ performance.sessions }} completed irrigations · {{ performance.liters|default:0|floatformat:0 }} L</p><h3>Activity history</h3>{% for task in activity %}<p>{{ task.date }} · {{ task.water_liters }} L <span class="badge {{ task.status }}">{{ task.get_status_display }}</span></p>{% empty %}<p>No irrigation records yet.</p>{% endfor %}</section>{% endblock %}
